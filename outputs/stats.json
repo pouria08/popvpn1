@@ -1,18 +1,16 @@
 {
-  "generated_at": "2026-11-28 13:09:28 UTC",
+  "generated_at": "2026-11-28 20:59:22 UTC",
   "version": "2.0.0",
-  "duration_ms": 736,
-  "total": 7,
-  "unique": 7,
-  "parsed": 7,
-  "raw_lines": 7,
+  "duration_ms": 1420,
+  "total": 4,
+  "unique": 4,
+  "parsed": 4,
+  "raw_lines": 4,
   "duplicates": 0,
   "invalid": 0,
   "by_protocol": {
-    "vless": 3,
-    "trojan": 1,
-    "ss": 2,
-    "vmess": 1
+    "vless": 2,
+    "ss": 2
   },
   "by_country": [
     {
@@ -20,38 +18,24 @@
       "name": "Germany",
       "flag": "🇩🇪",
       "region": "EU",
-      "count": 3
+      "count": 2
     },
     {
-      "code": "FR",
-      "name": "France",
-      "flag": "🇫🇷",
+      "code": "GB",
+      "name": "United Kingdom",
+      "flag": "🇬🇧",
       "region": "EU",
       "count": 1
     },
     {
-      "code": "JP",
-      "name": "Japan",
-      "flag": "🇯🇵",
-      "region": "AS",
-      "count": 1
-    },
-    {
-      "code": "NL",
-      "name": "Netherlands",
-      "flag": "🇳🇱",
+      "code": "NO",
+      "name": "Norway",
+      "flag": "🇳🇴",
       "region": "EU",
-      "count": 1
-    },
-    {
-      "code": "US",
-      "name": "United States",
-      "flag": "🇺🇸",
-      "region": "NA",
       "count": 1
     }
   ],
-  "country_count": 5,
+  "country_count": 3,
   "sources": {
     "total": 1,
     "ok": 1,
@@ -62,17 +46,17 @@
     {
       "name": "boltnet.org",
       "url": "https://boltnet.org/m/YVJWwJp9BfQ1_cw2ag9UJw",
-      "last_configs": 7,
+      "last_configs": 4,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 728,
+      "elapsed_ms": 1418,
       "error": "",
       "success_rate": 1.0,
       "paused": false
     }
   ],
   "per_source": {
-    "boltnet.org": 7
+    "boltnet.org": 4
   },
   "cache": {
     "enabled": true,
@@ -93,15 +77,13 @@
     "avg_latency_ms": 0
   },
   "audit": {
-    "kept": 7,
+    "kept": 4,
     "dropped": 0,
     "insecure": 0,
     "private_hosts": 0,
-    "placeholder_credentials": 1,
-    "warnings": {
-      "weak-credential": 1
-    },
+    "placeholder_credentials": 0,
+    "warnings": {},
     "dropped_reasons": {}
   },
-  "previous_total": 19
+  "previous_total": 7
 }

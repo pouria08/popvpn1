@@ -1,17 +1,17 @@
 {
   "sources": {
     "https://boltnet.org/m/YVJWwJp9BfQ1_cw2ag9UJw": {
-      "attempts": 26,
-      "avg_ms": 824,
+      "attempts": 27,
+      "avg_ms": 1061,
       "fail_streak": 0,
-      "last_configs": 7,
+      "last_configs": 4,
       "last_error": "",
       "last_fail_at": 0,
-      "last_ok_at": 1795871368,
+      "last_ok_at": 1795899562,
       "last_status": 200,
       "name": "boltnet.org",
       "reliability": 1.0,
-      "successes": 26
+      "successes": 27
     },
     "https://gitverse.ru/api/repos/flaafix/AetrisVPN/raw/branch/master/AetrisVPN.txt": {
       "attempts": 23,
@@ -287,5 +287,5 @@
       "successes": 13
     }
   },
-  "updated_at": 1795871368
+  "updated_at": 1795899562
 }

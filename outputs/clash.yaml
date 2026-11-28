@@ -1,6 +1,6 @@
 # POPVPN X — Clash / Mihomo profile
-# generated: 2026-11-28 13:09:28 UTC
-# configs: 7
+# generated: 2026-11-28 20:59:22 UTC
+# configs: 4
 
 mixed-port: 7890
 allow-lan: false
@@ -24,90 +24,54 @@ dns:
     - "https://8.8.4.4/dns-query"
     - "tls://9.9.9.9:853"
 proxies:
-  - name: POPVPN 0001 🇩🇪 DE VLESS REALITY
-    server: 213.109.107.38
-    port: 443
-    type: vless
-    uuid: aa4645a0-35c4-4d5e-af13-b9e7cffc95d1
-    udp: true
-    tls: true
-    servername: dk.cachevault.net
-    flow: xtls-rprx-vision
-    client-fingerprint: firefox
-    reality-opts:
-      public-key: XTX6Yvtj5B4HENQbNCS0MH3jDqq5vj5gWlg2nilTviE
-      short-id: 8ba02790a1480848
-  - name: POPVPN 0002 🇳🇱 NL VLESS REALITY
-    server: 5.188.72.82
+  - name: POPVPN 0001 🇳🇴 NO VLESS REALITY
+    server: 157.22.190.6
     port: 443
     type: vless
     uuid: f4b08bf1-d9bd-4755-aa88-ba922282c608
     udp: true
     tls: true
-    servername: natakeh743.lkfnvflknsdn.com
+    servername: rusamicro1.richhoodfoc.com
     flow: xtls-rprx-vision
     client-fingerprint: firefox
     reality-opts:
-      public-key: 4yLVV3M8vaHpurPJ2NvTwhWkhWmsNxPYtQMwEHYQBxc
-      short-id: e6accea441fd1d07
-  - name: POPVPN 0003 🇫🇷 FR VLESS REALITY
-    server: 81.176.229.246
-    port: 443
+      public-key: 3DwompA3EdEejqnn5BGvHkbshedjlCt9CNBY_TfkyXo
+      short-id: 14b02c0ff03113ed
+  - name: POPVPN 0002 🇬🇧 GB VLESS REALITY
+    server: 45.131.184.173
+    port: 8443
     type: vless
-    uuid: aa4645a0-35c4-4d5e-af13-b9e7cffc95d1
+    uuid: 5f2ed397-c31b-47c0-bc99-6301526de308
     udp: true
     tls: true
-    servername: fr.cachevault.net
+    servername: de8.devtalks.pro
     flow: xtls-rprx-vision
     client-fingerprint: firefox
     reality-opts:
-      public-key: XTX6Yvtj5B4HENQbNCS0MH3jDqq5vj5gWlg2nilTviE
-      short-id: 8ba02790a1480848
-  - name: POPVPN 0004 🇺🇸 US TROJAN WS
-    server: ipfast.kingmna.com
+      public-key: FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8
+      short-id: 7da3ba09a037e956
+  - name: POPVPN 0003 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
+    server: 18.132.195.197
     port: 443
-    type: trojan
-    password: Z-jckziI1rW4yrUMorrv0Q
+    type: ss
+    cipher: 2022-blake3-chacha20-poly1305
+    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
     udp: true
-    sni: cdn.akamai.steamstatic.com
-    network: ws
-    ws-opts:
-      path: "/TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER-TELEGRAM-@NUFiLTER"
-      headers:
-        Host: cdn.akamai.steamstatic.com
-  - name: POPVPN 0005 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
-    server: 8.209.80.17
+  - name: POPVPN 0004 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
+    server: 18.193.102.118
     port: 443
     type: ss
     cipher: 2022-blake3-chacha20-poly1305
     password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
     udp: true
-  - name: POPVPN 0006 🇩🇪 DE VMESS TCP
-    server: ir.wbzo.ir
-    port: 2080
-    type: vmess
-    uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
-    alterId: 0
-    cipher: auto
-    udp: true
-  - name: POPVPN 0007 🇯🇵 JP SS AES-256-GCM
-    server: 8.216.17.189
-    port: 5555
-    type: ss
-    cipher: aes-256-gcm
-    password: "123456"
-    udp: true
 proxy-groups:
   - name: AUTO
     type: url-test
     proxies:
-      - POPVPN 0001 🇩🇪 DE VLESS REALITY
-      - POPVPN 0002 🇳🇱 NL VLESS REALITY
-      - POPVPN 0003 🇫🇷 FR VLESS REALITY
-      - POPVPN 0004 🇺🇸 US TROJAN WS
-      - POPVPN 0005 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
-      - POPVPN 0006 🇩🇪 DE VMESS TCP
-      - POPVPN 0007 🇯🇵 JP SS AES-256-GCM
+      - POPVPN 0001 🇳🇴 NO VLESS REALITY
+      - POPVPN 0002 🇬🇧 GB VLESS REALITY
+      - POPVPN 0003 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
+      - POPVPN 0004 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
     url: "https://www.gstatic.com/generate_204"
     interval: 300
     tolerance: 50
@@ -115,38 +79,22 @@ proxy-groups:
     type: select
     proxies:
       - AUTO
-      - POPVPN 0001 🇩🇪 DE VLESS REALITY
-      - POPVPN 0002 🇳🇱 NL VLESS REALITY
-      - POPVPN 0003 🇫🇷 FR VLESS REALITY
-      - POPVPN 0004 🇺🇸 US TROJAN WS
-      - POPVPN 0005 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
-      - POPVPN 0006 🇩🇪 DE VMESS TCP
-      - POPVPN 0007 🇯🇵 JP SS AES-256-GCM
+      - POPVPN 0001 🇳🇴 NO VLESS REALITY
+      - POPVPN 0002 🇬🇧 GB VLESS REALITY
+      - POPVPN 0003 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
+      - POPVPN 0004 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
   - name: SS
     type: url-test
     proxies:
-      - POPVPN 0005 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
-      - POPVPN 0007 🇯🇵 JP SS AES-256-GCM
-    url: "https://www.gstatic.com/generate_204"
-    interval: 300
-  - name: TROJAN
-    type: url-test
-    proxies:
-      - POPVPN 0004 🇺🇸 US TROJAN WS
+      - POPVPN 0003 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
+      - POPVPN 0004 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
     url: "https://www.gstatic.com/generate_204"
     interval: 300
   - name: VLESS
     type: url-test
     proxies:
-      - POPVPN 0001 🇩🇪 DE VLESS REALITY
-      - POPVPN 0002 🇳🇱 NL VLESS REALITY
-      - POPVPN 0003 🇫🇷 FR VLESS REALITY
-    url: "https://www.gstatic.com/generate_204"
-    interval: 300
-  - name: VMESS
-    type: url-test
-    proxies:
-      - POPVPN 0006 🇩🇪 DE VMESS TCP
+      - POPVPN 0001 🇳🇴 NO VLESS REALITY
+      - POPVPN 0002 🇬🇧 GB VLESS REALITY
     url: "https://www.gstatic.com/generate_204"
     interval: 300
 rules:
