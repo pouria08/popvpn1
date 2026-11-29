@@ -1,17 +1,16 @@
 {
-  "generated_at": "2026-11-29 10:34:03 UTC",
+  "generated_at": "2026-11-29 19:22:08 UTC",
   "version": "2.0.0",
-  "duration_ms": 723,
-  "total": 12,
-  "unique": 12,
-  "parsed": 12,
-  "raw_lines": 13,
+  "duration_ms": 6823,
+  "total": 7,
+  "unique": 7,
+  "parsed": 7,
+  "raw_lines": 7,
   "duplicates": 0,
-  "invalid": 1,
+  "invalid": 0,
   "by_protocol": {
-    "vless": 6,
-    "trojan": 1,
-    "ss": 5
+    "vless": 5,
+    "ss": 2
   },
   "by_country": [
     {
@@ -19,52 +18,31 @@
       "name": "Germany",
       "flag": "🇩🇪",
       "region": "EU",
-      "count": 6
-    },
-    {
-      "code": "DK",
-      "name": "Denmark",
-      "flag": "🇩🇰",
-      "region": "EU",
-      "count": 1
-    },
-    {
-      "code": "ES",
-      "name": "Spain",
-      "flag": "🇪🇸",
-      "region": "EU",
-      "count": 1
-    },
-    {
-      "code": "HK",
-      "name": "Hong Kong",
-      "flag": "🇭🇰",
-      "region": "AS",
-      "count": 1
+      "count": 3
     },
     {
       "code": "NL",
       "name": "Netherlands",
       "flag": "🇳🇱",
       "region": "EU",
-      "count": 1
+      "count": 2
     },
     {
-      "code": "PL",
-      "name": "Poland",
-      "flag": "🇵🇱",
+      "code": "FI",
+      "name": "Finland",
+      "flag": "🇫🇮",
       "region": "EU",
       "count": 1
     },
     {
-      "code": "RU",
-      "name": "Russia",
-      "flag": "🇷🇺",
-      "region": "",
+      "code": "IE",
+      "name": "Ireland",
+      "flag": "🇮🇪",
+      "region": "EU",
       "count": 1
     }
   ],
-  "country_count": 7,
+  "country_count": 4,
   "sources": {
     "total": 1,
     "ok": 1,
@@ -75,17 +53,17 @@
     {
       "name": "boltnet.org",
       "url": "https://boltnet.org/m/YVJWwJp9BfQ1_cw2ag9UJw",
-      "last_configs": 12,
+      "last_configs": 7,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 720,
+      "elapsed_ms": 6820,
       "error": "",
       "success_rate": 1.0,
       "paused": false
     }
   ],
   "per_source": {
-    "boltnet.org": 12
+    "boltnet.org": 7
   },
   "cache": {
     "enabled": true,
@@ -106,7 +84,7 @@
     "avg_latency_ms": 0
   },
   "audit": {
-    "kept": 12,
+    "kept": 7,
     "dropped": 0,
     "insecure": 0,
     "private_hosts": 0,
@@ -114,5 +92,5 @@
     "warnings": {},
     "dropped_reasons": {}
   },
-  "previous_total": 17
+  "previous_total": 12
 }
