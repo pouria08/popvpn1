@@ -29,13 +29,21 @@
       "tag": "select",
       "type": "selector",
       "outbounds": [
-        "POPVPN 0001 🇺🇸 US VLESS REALITY",
-        "POPVPN 0002 🇬🇧 GB VLESS REALITY",
-        "POPVPN 0003 🇩🇪 DE VLESS REALITY",
-        "POPVPN 0004 🇫🇮 FI VLESS TLS",
-        "POPVPN 0005 🇪🇪 EE VLESS TLS",
-        "POPVPN 0006 🇨🇳 CN VMESS H2",
-        "POPVPN 0007 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305"
+        "POPVPN 0001 🇮🇳 IN VLESS REALITY",
+        "POPVPN 0002 🇩🇪 DE VLESS REALITY",
+        "POPVPN 0003 🇺🇸 US VLESS REALITY",
+        "POPVPN 0004 🇳🇱 NL TROJAN WS",
+        "POPVPN 0005 🇦🇲 AM VLESS GRPC",
+        "POPVPN 0006 🇺🇸 US VLESS XHTTP",
+        "POPVPN 0007 🇫🇮 FI VLESS TLS",
+        "POPVPN 0008 🇩🇪 DE VLESS TCP",
+        "POPVPN 0009 🇨🇳 CN VMESS H2",
+        "POPVPN 0010 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305",
+        "POPVPN 0011 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305",
+        "POPVPN 0012 🇩🇪 DE SS 2022-BLAKE3-AES-128-GCM",
+        "POPVPN 0013 🇹🇭 TH SS CHACHA20-IETF-POLY1305",
+        "POPVPN 0014 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305",
+        "POPVPN 0015 🇩🇪 DE SS CHACHA20-IETF-POLY1305"
       ]
     },
     {
@@ -51,85 +59,123 @@
       "type": "dns"
     },
     {
-      "tag": "POPVPN 0001 🇺🇸 US VLESS REALITY",
-      "server": "48.102.221.236",
-      "server_port": 443,
+      "tag": "POPVPN 0001 🇮🇳 IN VLESS REALITY",
+      "server": "187.127.191.9",
+      "server_port": 8443,
       "type": "vless",
-      "uuid": "6ac6d17d-040c-4fab-940e-8f5d72c3fed6",
+      "uuid": "e3b4183a-a631-4afa-ba34-e092ed662b6c",
       "tls": {
         "enabled": true,
-        "server_name": "www.samsung.com",
+        "server_name": "ftp.debian.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "12UHjWCU_BNIkRmxt-6QKAuVuSIFzoS2jkN1BIMzGjM"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "ftp.debian.org"
+      }
+    },
+    {
+      "tag": "POPVPN 0002 🇩🇪 DE VLESS REALITY",
+      "server": "48.103.226.42",
+      "server_port": 3443,
+      "type": "vless",
+      "uuid": "d1f5e425-5c73-4138-a061-c3cc38245eed",
+      "tls": {
+        "enabled": true,
+        "server_name": "ixcyo6hhwjb4.yamlnest.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "t0FW92GM6EG9P_AK6mPCs1U8ZNavjJtLVXyy7kmsxwc",
-          "short_id": "64"
+          "public_key": "NveXWKxUgSKAPTUJUWayMCycew9mbQvkCFhT3eM0dFU",
+          "short_id": "89a0273c7458bb6d"
         }
       }
     },
     {
-      "tag": "POPVPN 0002 🇬🇧 GB VLESS REALITY",
-      "server": "193.202.113.122",
-      "server_port": 443,
+      "tag": "POPVPN 0003 🇺🇸 US VLESS REALITY",
+      "server": "irressmi.cdn44azadhi.ir",
+      "server_port": 2073,
       "type": "vless",
-      "uuid": "6e7074b7-1af9-441d-9e01-2364e3eb8460",
-      "flow": "xtls-rprx-vision",
+      "uuid": "ae6033bf-dc42-48fc-8913-ed011a5fb78b",
       "tls": {
         "enabled": true,
-        "server_name": "170.0.0.192.in-addr.arpa",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "65d6SIYIqiX-SN4vx_BnNiQJ8Lnr0HAgUKoT7WgWRgI",
-          "short_id": "ee169e93d3c277a1"
-        }
-      }
-    },
-    {
-      "tag": "POPVPN 0003 🇩🇪 DE VLESS REALITY",
-      "server": "vip.orevix.ir",
-      "server_port": 1100,
-      "type": "vless",
-      "uuid": "2f4320dc-8e67-41b6-863a-cef4a3330381",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.hetzner.com",
+        "server_name": "play.google.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "QD7f8BQsadt0xU8we0HHo8dS_COP-gf5HHoGD09aoFg",
-          "short_id": "6a9bed35efd745b4"
+          "public_key": "_BrRNz1aXqRmdQnYw0ofYeTkaXhU-6XfKUcrggpt_VU",
+          "short_id": "012a0b4cefe4466e"
         }
       }
     },
     {
-      "tag": "POPVPN 0004 🇫🇮 FI VLESS TLS",
-      "server": "165.231.157.162",
-      "server_port": 8443,
-      "type": "vless",
-      "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
-      "flow": "xtls-rprx-vision",
+      "tag": "POPVPN 0004 🇳🇱 NL TROJAN WS",
+      "server": "gta.xelviro.ir",
+      "server_port": 2087,
+      "type": "trojan",
+      "password": "QzVKeGlc2qYRxyzWb3xZFjHbqY2JmOfZ",
       "tls": {
         "enabled": true,
-        "server_name": "usr-6b09ce88-api-v3.alcors.net",
+        "server_name": "gtavi.xelviro.ir",
         "utls": {
           "enabled": true,
-          "fingerprint": "qq"
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/wss",
+        "headers": {
+          "Host": "gtavi.xelviro.ir"
         }
       }
     },
     {
-      "tag": "POPVPN 0005 🇪🇪 EE VLESS TLS",
-      "server": "196.198.111.190",
+      "tag": "POPVPN 0005 🇦🇲 AM VLESS GRPC",
+      "server": "77.90.25.145",
+      "server_port": 8450,
+      "type": "vless",
+      "uuid": "bc674dd1-a012-4e15-b0aa-08dc09999837",
+      "tls": {
+        "enabled": true,
+        "server_name": "arma2ra.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "Arma2ra"
+      }
+    },
+    {
+      "tag": "POPVPN 0006 🇺🇸 US VLESS XHTTP",
+      "server": "48.102.54.78",
+      "server_port": 2083,
+      "type": "vless",
+      "uuid": "3d359294-b80a-4ba6-bfc0-91642d6aad74",
+      "tls": {
+        "enabled": true,
+        "server_name": "fl17.mousspeed2.site"
+      }
+    },
+    {
+      "tag": "POPVPN 0007 🇫🇮 FI VLESS TLS",
+      "server": "one.alpheratzz.org",
       "server_port": 8443,
       "type": "vless",
       "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
@@ -144,7 +190,15 @@
       }
     },
     {
-      "tag": "POPVPN 0006 🇨🇳 CN VMESS H2",
+      "tag": "POPVPN 0008 🇩🇪 DE VLESS TCP",
+      "server": "167.233.188.104",
+      "server_port": 9090,
+      "type": "vless",
+      "uuid": "baab6607-55cc-4a8b-a88a-556cc259b211",
+      "flow": "xtls-rprx-vision"
+    },
+    {
+      "tag": "POPVPN 0009 🇨🇳 CN VMESS H2",
       "server": "106.15.107.224",
       "server_port": 54321,
       "type": "vmess",
@@ -153,12 +207,52 @@
       "alter_id": 0
     },
     {
-      "tag": "POPVPN 0007 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305",
-      "server": "18.199.87.125",
+      "tag": "POPVPN 0010 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305",
+      "server": "18.135.15.16",
+      "server_port": 443,
+      "type": "shadowsocks",
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+    },
+    {
+      "tag": "POPVPN 0011 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305",
+      "server": "3.70.246.195",
       "server_port": 443,
       "type": "shadowsocks",
       "method": "2022-blake3-chacha20-poly1305",
       "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "tag": "POPVPN 0012 🇩🇪 DE SS 2022-BLAKE3-AES-128-GCM",
+      "server": "31.56.7.237",
+      "server_port": 9446,
+      "type": "shadowsocks",
+      "method": "2022-blake3-aes-128-gcm",
+      "password": "eCTZsyuW4wZz1MulSky/iw=="
+    },
+    {
+      "tag": "POPVPN 0013 🇹🇭 TH SS CHACHA20-IETF-POLY1305",
+      "server": "45.144.164.241",
+      "server_port": 1081,
+      "type": "shadowsocks",
+      "method": "chacha20-ietf-poly1305",
+      "password": "ilo6o4xrzbcphakg"
+    },
+    {
+      "tag": "POPVPN 0014 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305",
+      "server": "8.211.38.164",
+      "server_port": 443,
+      "type": "shadowsocks",
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "tag": "POPVPN 0015 🇩🇪 DE SS CHACHA20-IETF-POLY1305",
+      "server": "e1.cover20.ir",
+      "server_port": 51570,
+      "type": "shadowsocks",
+      "method": "chacha20-ietf-poly1305",
+      "password": "K4H8rx5eo9XOYFuiMRSA9/MLDayzuogNZuuMNDSljV8="
     }
   ],
   "route": {
@@ -183,7 +277,7 @@
   },
   "_meta": {
     "title": "POPVPN X",
-    "generated_at": "2026-11-30 11:45:47 UTC",
-    "count": 7
+    "generated_at": "2026-12-01 02:25:05 UTC",
+    "count": 15
   }
 }
