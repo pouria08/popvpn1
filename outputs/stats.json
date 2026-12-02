@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-01 21:22:49 UTC",
+  "generated_at": "2026-12-02 17:30:29 UTC",
   "version": "2.0.0",
-  "duration_ms": 1133,
+  "duration_ms": 660,
   "total": 5,
   "unique": 5,
   "parsed": 5,
@@ -9,33 +9,39 @@
   "duplicates": 0,
   "invalid": 0,
   "by_protocol": {
-    "vless": 2,
-    "ss": 3
+    "vless": 5
   },
   "by_country": [
     {
-      "code": "DE",
-      "name": "Germany",
-      "flag": "🇩🇪",
-      "region": "EU",
-      "count": 3
+      "code": "SG",
+      "name": "Singapore",
+      "flag": "🇸🇬",
+      "region": "AS",
+      "count": 2
     },
     {
-      "code": "AM",
-      "name": "Armenia",
-      "flag": "🇦🇲",
-      "region": "AS",
+      "code": "AL",
+      "name": "Albania",
+      "flag": "🇦🇱",
+      "region": "EU",
       "count": 1
     },
     {
-      "code": "US",
-      "name": "United States",
-      "flag": "🇺🇸",
-      "region": "NA",
+      "code": "FI",
+      "name": "Finland",
+      "flag": "🇫🇮",
+      "region": "EU",
+      "count": 1
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "flag": "🇸🇪",
+      "region": "EU",
       "count": 1
     }
   ],
-  "country_count": 3,
+  "country_count": 4,
   "sources": {
     "total": 1,
     "ok": 1,
@@ -49,7 +55,7 @@
       "last_configs": 5,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 1131,
+      "elapsed_ms": 657,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -79,11 +85,13 @@
   "audit": {
     "kept": 5,
     "dropped": 0,
-    "insecure": 0,
+    "insecure": 1,
     "private_hosts": 0,
     "placeholder_credentials": 0,
-    "warnings": {},
+    "warnings": {
+      "allow-insecure": 1
+    },
     "dropped_reasons": {}
   },
-  "previous_total": 15
+  "previous_total": 5
 }

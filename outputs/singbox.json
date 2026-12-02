@@ -29,11 +29,11 @@
       "tag": "select",
       "type": "selector",
       "outbounds": [
-        "POPVPN 0001 🇩🇪 DE VLESS GRPC",
-        "POPVPN 0002 🇦🇲 AM VLESS GRPC",
-        "POPVPN 0003 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305",
-        "POPVPN 0004 🇺🇸 US SS CHACHA20-IETF-POLY1305",
-        "POPVPN 0005 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305"
+        "POPVPN 0001 🇸🇬 SG VLESS REALITY",
+        "POPVPN 0002 🇫🇮 FI VLESS REALITY",
+        "POPVPN 0003 🇦🇱 AL VLESS REALITY",
+        "POPVPN 0004 🇸🇪 SE VLESS TCP",
+        "POPVPN 0005 🇸🇬 SG VLESS TLS"
       ]
     },
     {
@@ -49,66 +49,89 @@
       "type": "dns"
     },
     {
-      "tag": "POPVPN 0001 🇩🇪 DE VLESS GRPC",
-      "server": "179.254.166.8",
+      "tag": "POPVPN 0001 🇸🇬 SG VLESS REALITY",
+      "server": "45.150.36.111",
       "server_port": 443,
       "type": "vless",
-      "uuid": "ae63fc82-33cf-4e57-abf1-431067ee54ff",
+      "uuid": "810d2d46-81e4-4a3a-a9e5-0ce91983b8ed",
       "tls": {
         "enabled": true,
-        "server_name": "rankbackoff.cleanfoodshop.org",
+        "server_name": "www.sutd.edu.sg",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8",
+          "short_id": "0123456789abcdef"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "/grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/"
       }
     },
     {
-      "tag": "POPVPN 0002 🇦🇲 AM VLESS GRPC",
-      "server": "77.90.25.145",
-      "server_port": 8450,
+      "tag": "POPVPN 0002 🇫🇮 FI VLESS REALITY",
+      "server": "169.40.34.13",
+      "server_port": 443,
       "type": "vless",
-      "uuid": "bc674dd1-a012-4e15-b0aa-08dc09999837",
+      "uuid": "3eb7419d-ce9f-000b-86c0-101332a6a2ee",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "arma2ra.ru",
+        "server_name": "key-master-saver.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY",
+          "short_id": "1c3e8241a8743df9"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "Arma2ra"
       }
     },
     {
-      "tag": "POPVPN 0003 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305",
-      "server": "18.196.63.49",
+      "tag": "POPVPN 0003 🇦🇱 AL VLESS REALITY",
+      "server": "45.89.60.132",
       "server_port": 443,
-      "type": "shadowsocks",
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+      "type": "vless",
+      "uuid": "ab92c3c2-8ffa-4818-a54b-d901b00e348b",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "bampersklad-20261130.autorazbor.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU",
+          "short_id": "6ba85179"
+        }
+      }
     },
     {
-      "tag": "POPVPN 0004 🇺🇸 US SS CHACHA20-IETF-POLY1305",
-      "server": "198.46.171.187",
-      "server_port": 23331,
-      "type": "shadowsocks",
-      "method": "chacha20-ietf-poly1305",
-      "password": "A6034C4106C14A54EBB79A3F9B843297"
+      "tag": "POPVPN 0004 🇸🇪 SE VLESS TCP",
+      "server": "angel.wowwow851.ir",
+      "server_port": 20873,
+      "type": "vless",
+      "uuid": "727ac3b2-ce8d-484e-a93e-7b5451be4ca1"
     },
     {
-      "tag": "POPVPN 0005 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305",
-      "server": "3.9.179.72",
+      "tag": "POPVPN 0005 🇸🇬 SG VLESS TLS",
+      "server": "premiumspeed.sahanwickramasinghe.com",
       "server_port": 443,
-      "type": "shadowsocks",
-      "method": "2022-blake3-chacha20-poly1305",
-      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+      "type": "vless",
+      "uuid": "b79e69f9-fa1b-4016-a5b2-9cc9bb9e9b72",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.googleapis.cn",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "insecure": true
+      }
     }
   ],
   "route": {
@@ -133,7 +156,7 @@
   },
   "_meta": {
     "title": "POPVPN X",
-    "generated_at": "2026-12-01 21:22:49 UTC",
+    "generated_at": "2026-12-02 17:30:29 UTC",
     "count": 5
   }
 }

@@ -1,5 +1,5 @@
 # POPVPN X — Clash / Mihomo profile
-# generated: 2026-12-01 21:22:49 UTC
+# generated: 2026-12-02 17:30:29 UTC
 # configs: 5
 
 mixed-port: 7890
@@ -24,60 +24,68 @@ dns:
     - "https://8.8.4.4/dns-query"
     - "tls://9.9.9.9:853"
 proxies:
-  - name: POPVPN 0001 🇩🇪 DE VLESS GRPC
-    server: 179.254.166.8
+  - name: POPVPN 0001 🇸🇬 SG VLESS REALITY
+    server: 45.150.36.111
     port: 443
     type: vless
-    uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+    uuid: 810d2d46-81e4-4a3a-a9e5-0ce91983b8ed
     udp: true
     tls: true
-    servername: rankbackoff.cleanfoodshop.org
+    servername: www.sutd.edu.sg
     client-fingerprint: firefox
-    network: grpc
-    grpc-opts:
-      grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
-  - name: POPVPN 0002 🇦🇲 AM VLESS GRPC
-    server: 77.90.25.145
-    port: 8450
+    reality-opts:
+      public-key: PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8
+      short-id: 0123456789abcdef
+  - name: POPVPN 0002 🇫🇮 FI VLESS REALITY
+    server: 169.40.34.13
+    port: 443
     type: vless
-    uuid: bc674dd1-a012-4e15-b0aa-08dc09999837
+    uuid: 3eb7419d-ce9f-000b-86c0-101332a6a2ee
     udp: true
     tls: true
-    servername: arma2ra.ru
-    client-fingerprint: edge
-    network: grpc
-    grpc-opts:
-      grpc-service-name: Arma2ra
-  - name: POPVPN 0003 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
-    server: 18.196.63.49
+    servername: key-master-saver.com
+    flow: xtls-rprx-vision
+    client-fingerprint: chrome
+    reality-opts:
+      public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+      short-id: 1c3e8241a8743df9
+  - name: POPVPN 0003 🇦🇱 AL VLESS REALITY
+    server: 45.89.60.132
     port: 443
-    type: ss
-    cipher: 2022-blake3-chacha20-poly1305
-    password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+    type: vless
+    uuid: ab92c3c2-8ffa-4818-a54b-d901b00e348b
     udp: true
-  - name: POPVPN 0004 🇺🇸 US SS CHACHA20-IETF-POLY1305
-    server: 198.46.171.187
-    port: 23331
-    type: ss
-    cipher: chacha20-ietf-poly1305
-    password: A6034C4106C14A54EBB79A3F9B843297
+    tls: true
+    servername: bampersklad-20261130.autorazbor.org
+    flow: xtls-rprx-vision
+    client-fingerprint: firefox
+    reality-opts:
+      public-key: XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU
+      short-id: 6ba85179
+  - name: POPVPN 0004 🇸🇪 SE VLESS TCP
+    server: angel.wowwow851.ir
+    port: 20873
+    type: vless
+    uuid: 727ac3b2-ce8d-484e-a93e-7b5451be4ca1
     udp: true
-  - name: POPVPN 0005 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
-    server: 3.9.179.72
+  - name: POPVPN 0005 🇸🇬 SG VLESS TLS
+    server: premiumspeed.sahanwickramasinghe.com
     port: 443
-    type: ss
-    cipher: 2022-blake3-chacha20-poly1305
-    password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+    type: vless
+    uuid: b79e69f9-fa1b-4016-a5b2-9cc9bb9e9b72
     udp: true
+    tls: true
+    servername: www.googleapis.cn
+    client-fingerprint: chrome
 proxy-groups:
   - name: AUTO
     type: url-test
     proxies:
-      - POPVPN 0001 🇩🇪 DE VLESS GRPC
-      - POPVPN 0002 🇦🇲 AM VLESS GRPC
-      - POPVPN 0003 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
-      - POPVPN 0004 🇺🇸 US SS CHACHA20-IETF-POLY1305
-      - POPVPN 0005 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
+      - POPVPN 0001 🇸🇬 SG VLESS REALITY
+      - POPVPN 0002 🇫🇮 FI VLESS REALITY
+      - POPVPN 0003 🇦🇱 AL VLESS REALITY
+      - POPVPN 0004 🇸🇪 SE VLESS TCP
+      - POPVPN 0005 🇸🇬 SG VLESS TLS
     url: "https://www.gstatic.com/generate_204"
     interval: 300
     tolerance: 50
@@ -85,24 +93,19 @@ proxy-groups:
     type: select
     proxies:
       - AUTO
-      - POPVPN 0001 🇩🇪 DE VLESS GRPC
-      - POPVPN 0002 🇦🇲 AM VLESS GRPC
-      - POPVPN 0003 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
-      - POPVPN 0004 🇺🇸 US SS CHACHA20-IETF-POLY1305
-      - POPVPN 0005 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
-  - name: SS
-    type: url-test
-    proxies:
-      - POPVPN 0003 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
-      - POPVPN 0004 🇺🇸 US SS CHACHA20-IETF-POLY1305
-      - POPVPN 0005 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305
-    url: "https://www.gstatic.com/generate_204"
-    interval: 300
+      - POPVPN 0001 🇸🇬 SG VLESS REALITY
+      - POPVPN 0002 🇫🇮 FI VLESS REALITY
+      - POPVPN 0003 🇦🇱 AL VLESS REALITY
+      - POPVPN 0004 🇸🇪 SE VLESS TCP
+      - POPVPN 0005 🇸🇬 SG VLESS TLS
   - name: VLESS
     type: url-test
     proxies:
-      - POPVPN 0001 🇩🇪 DE VLESS GRPC
-      - POPVPN 0002 🇦🇲 AM VLESS GRPC
+      - POPVPN 0001 🇸🇬 SG VLESS REALITY
+      - POPVPN 0002 🇫🇮 FI VLESS REALITY
+      - POPVPN 0003 🇦🇱 AL VLESS REALITY
+      - POPVPN 0004 🇸🇪 SE VLESS TCP
+      - POPVPN 0005 🇸🇬 SG VLESS TLS
     url: "https://www.gstatic.com/generate_204"
     interval: 300
 rules:
