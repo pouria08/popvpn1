@@ -29,11 +29,13 @@
       "tag": "select",
       "type": "selector",
       "outbounds": [
-        "POPVPN 0001 🇸🇬 SG VLESS REALITY",
-        "POPVPN 0002 🇫🇮 FI VLESS REALITY",
-        "POPVPN 0003 🇦🇱 AL VLESS REALITY",
-        "POPVPN 0004 🇸🇪 SE VLESS TCP",
-        "POPVPN 0005 🇸🇬 SG VLESS TLS"
+        "POPVPN 0001 🇳🇱 NL VLESS REALITY",
+        "POPVPN 0002 🇺🇸 US VLESS REALITY",
+        "POPVPN 0003 🇹🇷 TR VLESS REALITY",
+        "POPVPN 0004 🇬🇧 GB VLESS REALITY",
+        "POPVPN 0005 🇦🇱 AL VLESS REALITY",
+        "POPVPN 0006 🇸🇪 SE VLESS TCP",
+        "POPVPN 0007 🇳🇱 NL SS CHACHA20-IETF-POLY1305"
       ]
     },
     {
@@ -49,89 +51,126 @@
       "type": "dns"
     },
     {
-      "tag": "POPVPN 0001 🇸🇬 SG VLESS REALITY",
-      "server": "45.150.36.111",
+      "tag": "POPVPN 0001 🇳🇱 NL VLESS REALITY",
+      "server": "94.103.2.48",
       "server_port": 443,
       "type": "vless",
-      "uuid": "810d2d46-81e4-4a3a-a9e5-0ce91983b8ed",
+      "uuid": "ca416814-a49f-4994-8558-b0475df6b217",
       "tls": {
         "enabled": true,
-        "server_name": "www.sutd.edu.sg",
+        "server_name": "www.nespresso.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8",
-          "short_id": "0123456789abcdef"
+          "public_key": "WScRDlKWcs7NSnn1ljMxB-eN4fcMhpc_Zgb_J3XmzDU",
+          "short_id": "8f6b499e"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "grpc"
       }
     },
     {
-      "tag": "POPVPN 0002 🇫🇮 FI VLESS REALITY",
-      "server": "169.40.34.13",
+      "tag": "POPVPN 0002 🇺🇸 US VLESS REALITY",
+      "server": "192.255.149.219",
       "server_port": 443,
       "type": "vless",
-      "uuid": "3eb7419d-ce9f-000b-86c0-101332a6a2ee",
+      "uuid": "9346a2f7-193d-4a9f-a64a-2386f530068e",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "key-master-saver.com",
+        "server_name": "www.cloudflare.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY",
-          "short_id": "1c3e8241a8743df9"
+          "public_key": "18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk",
+          "short_id": "96c3071ad2ae0e73"
         }
       }
     },
     {
-      "tag": "POPVPN 0003 🇦🇱 AL VLESS REALITY",
-      "server": "45.89.60.132",
-      "server_port": 443,
+      "tag": "POPVPN 0003 🇹🇷 TR VLESS REALITY",
+      "server": "82.22.134.13",
+      "server_port": 25001,
       "type": "vless",
-      "uuid": "ab92c3c2-8ffa-4818-a54b-d901b00e348b",
+      "uuid": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "bampersklad-20261130.autorazbor.org",
+        "server_name": "cdn.amplitude.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "OJLt2sJ2yh3cjr4W-smWQyjguhhtBmHY4OD9XsQoVVY",
+          "short_id": "8fdcde3347a98cd6"
+        }
+      }
+    },
+    {
+      "tag": "POPVPN 0004 🇬🇧 GB VLESS REALITY",
+      "server": "87.58.203.36",
+      "server_port": 8443,
+      "type": "vless",
+      "uuid": "9412d680-6db4-436c-ba67-13eae8fb609b",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "nl8.zelviroi.org",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU",
-          "short_id": "6ba85179"
+          "public_key": "FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8",
+          "short_id": "7da3ba09a037e956"
         }
       }
     },
     {
-      "tag": "POPVPN 0004 🇸🇪 SE VLESS TCP",
+      "tag": "POPVPN 0005 🇦🇱 AL VLESS REALITY",
+      "server": "vpn-4b16.al1.wcloud.pw",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "012c68c0-8f80-4f42-a6c3-1c30b775c2c1",
+      "tls": {
+        "enabled": true,
+        "server_name": "vpn-4b16.al1.wcloud.pw",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "OFBslJZsRDzVsaHWZm2GiT6HcLaP8rMfaHIjWUXQ1x0",
+          "short_id": "dcbb245cace3e01e"
+        }
+      }
+    },
+    {
+      "tag": "POPVPN 0006 🇸🇪 SE VLESS TCP",
       "server": "angel.wowwow851.ir",
       "server_port": 20873,
       "type": "vless",
-      "uuid": "727ac3b2-ce8d-484e-a93e-7b5451be4ca1"
+      "uuid": "996371a4-91a9-475b-9638-b4491285c526"
     },
     {
-      "tag": "POPVPN 0005 🇸🇬 SG VLESS TLS",
-      "server": "premiumspeed.sahanwickramasinghe.com",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "b79e69f9-fa1b-4016-a5b2-9cc9bb9e9b72",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.googleapis.cn",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "insecure": true
-      }
+      "tag": "POPVPN 0007 🇳🇱 NL SS CHACHA20-IETF-POLY1305",
+      "server": "5.45.69.160",
+      "server_port": 41212,
+      "type": "shadowsocks",
+      "method": "chacha20-ietf-poly1305",
+      "password": "2uxw8eyeklmSjAqgGOdg4z"
     }
   ],
   "route": {
@@ -156,7 +195,7 @@
   },
   "_meta": {
     "title": "POPVPN X",
-    "generated_at": "2026-12-02 17:30:29 UTC",
-    "count": 5
+    "generated_at": "2026-12-03 19:35:22 UTC",
+    "count": 7
   }
 }

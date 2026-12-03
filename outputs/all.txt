@@ -2,8 +2,10 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://810d2d46-81e4-4a3a-a9e5-0ce91983b8ed@45.150.36.111:443?type=xhttp&security=reality&fp=firefox&pbk=PKq6DUuCFHau4FteyGUU9jPEi1xJaAh5PmfqOaXWwQ8&sid=0123456789abcdef&sni=www.sutd.edu.sg&mode=auto#POPVPN 0001 🇸🇬 SG VLESS REALITY
-vless://3eb7419d-ce9f-000b-86c0-101332a6a2ee@169.40.34.13:443?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=key-master-saver.com&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&sid=1c3e8241a8743df9&fp=chrome#POPVPN 0002 🇫🇮 FI VLESS REALITY
-vless://ab92c3c2-8ffa-4818-a54b-d901b00e348b@45.89.60.132:443?security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=XNfikFybWtjJjWU7-QBGrr-D9YUW0uSK_sR7mDDUmRU&sid=6ba85179&sni=bampersklad-20261130.autorazbor.org#POPVPN 0003 🇦🇱 AL VLESS REALITY
-vless://727ac3b2-ce8d-484e-a93e-7b5451be4ca1@angel.wowwow851.ir:20873?encryption=none&security=none&type=tcp#POPVPN 0004 🇸🇪 SE VLESS TCP
-vless://b79e69f9-fa1b-4016-a5b2-9cc9bb9e9b72@premiumspeed.sahanwickramasinghe.com:443?security=tls&encryption=none&insecure=1&headerType=none&fp=chrome&type=tcp&allowInsecure=1&sni=www.googleapis.cn#POPVPN 0005 🇸🇬 SG VLESS TLS
+vless://ca416814-a49f-4994-8558-b0475df6b217@94.103.2.48:443?encryption=none&type=grpc&security=reality&sni=www.nespresso.com&pbk=WScRDlKWcs7NSnn1ljMxB-eN4fcMhpc_Zgb_J3XmzDU&sid=8f6b499e&fp=firefox&serviceName=grpc#POPVPN 0001 🇳🇱 NL VLESS REALITY
+vless://9346a2f7-193d-4a9f-a64a-2386f530068e@192.255.149.219:443?flow=xtls-rprx-vision&fp=chrome&pbk=18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk&security=reality&sid=96c3071ad2ae0e73&sni=www.cloudflare.com&type=tcp#POPVPN 0002 🇺🇸 US VLESS REALITY
+vless://d6517c1d-f348-4435-a82d-a8c0f6ceef5a@82.22.134.13:25001?encryption=none&flow=xtls-rprx-vision&type=tcp&security=reality&sni=cdn.amplitude.com&pbk=OJLt2sJ2yh3cjr4W-smWQyjguhhtBmHY4OD9XsQoVVY&sid=8fdcde3347a98cd6&fp=chrome#POPVPN 0003 🇹🇷 TR VLESS REALITY
+vless://9412d680-6db4-436c-ba67-13eae8fb609b@87.58.203.36:8443?security=reality&fp=firefox&sid=7da3ba09a037e956&sni=nl8.zelviroi.org&pbk=FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8&flow=xtls-rprx-vision#POPVPN 0004 🇬🇧 GB VLESS REALITY
+vless://012c68c0-8f80-4f42-a6c3-1c30b775c2c1@vpn-4b16.al1.wcloud.pw:443?encryption=none&security=reality&sni=vpn-4b16.al1.wcloud.pw&fp=chrome&pbk=OFBslJZsRDzVsaHWZm2GiT6HcLaP8rMfaHIjWUXQ1x0&sid=dcbb245cace3e01e&spx=%2F&type=tcp&headerType=none#POPVPN 0005 🇦🇱 AL VLESS REALITY
+vless://996371a4-91a9-475b-9638-b4491285c526@angel.wowwow851.ir:20873?encryption=none&security=none&type=tcp#POPVPN 0006 🇸🇪 SE VLESS TCP
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToydXh3OGV5ZWtsbVNqQXFnR09kZzR6@5.45.69.160:41212#POPVPN 0007 🇳🇱 NL SS CHACHA20-IETF-POLY1305
