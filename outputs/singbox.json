@@ -29,13 +29,15 @@
       "tag": "select",
       "type": "selector",
       "outbounds": [
-        "POPVPN 0001 🇳🇱 NL VLESS REALITY",
-        "POPVPN 0002 🇺🇸 US VLESS REALITY",
-        "POPVPN 0003 🇹🇷 TR VLESS REALITY",
-        "POPVPN 0004 🇬🇧 GB VLESS REALITY",
-        "POPVPN 0005 🇦🇱 AL VLESS REALITY",
-        "POPVPN 0006 🇸🇪 SE VLESS TCP",
-        "POPVPN 0007 🇳🇱 NL SS CHACHA20-IETF-POLY1305"
+        "POPVPN 0001 🇩🇪 DE VLESS REALITY",
+        "POPVPN 0002 🇫🇮 FI VLESS REALITY",
+        "POPVPN 0003 🇬🇧 GB VLESS REALITY",
+        "POPVPN 0004 🇫🇷 FR VLESS REALITY",
+        "POPVPN 0005 🇵🇱 PL VLESS TLS",
+        "POPVPN 0006 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305",
+        "POPVPN 0007 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305",
+        "POPVPN 0008 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305",
+        "POPVPN 0009 🇨🇳 CN VMESS NONE"
       ]
     },
     {
@@ -51,126 +53,135 @@
       "type": "dns"
     },
     {
-      "tag": "POPVPN 0001 🇳🇱 NL VLESS REALITY",
-      "server": "94.103.2.48",
-      "server_port": 443,
+      "tag": "POPVPN 0001 🇩🇪 DE VLESS REALITY",
+      "server": "panel.jorvexo.ir",
+      "server_port": 1152,
       "type": "vless",
-      "uuid": "ca416814-a49f-4994-8558-b0475df6b217",
+      "uuid": "ab00bd74-815f-4199-96aa-8e726317d77f",
       "tls": {
         "enabled": true,
-        "server_name": "www.nespresso.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "WScRDlKWcs7NSnn1ljMxB-eN4fcMhpc_Zgb_J3XmzDU",
-          "short_id": "8f6b499e"
-        }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "grpc"
-      }
-    },
-    {
-      "tag": "POPVPN 0002 🇺🇸 US VLESS REALITY",
-      "server": "192.255.149.219",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "9346a2f7-193d-4a9f-a64a-2386f530068e",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "in.tradingview.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "18bEDNtj1ORlPc0Sc7QhS0HCNLjwrY4vB3jpOxpmWDk",
-          "short_id": "96c3071ad2ae0e73"
+          "public_key": "Fmhl6wGywDftzMcxYFyzGrlHvP-XCwujzo_ULibHfHE",
+          "short_id": "ead6bdba606219a2"
         }
       }
     },
     {
-      "tag": "POPVPN 0003 🇹🇷 TR VLESS REALITY",
-      "server": "82.22.134.13",
-      "server_port": 25001,
+      "tag": "POPVPN 0002 🇫🇮 FI VLESS REALITY",
+      "server": "13.143.67.245",
+      "server_port": 443,
       "type": "vless",
       "uuid": "d6517c1d-f348-4435-a82d-a8c0f6ceef5a",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "cdn.amplitude.com",
+        "server_name": "www.nokia.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "su9BR8wuVzEIqOyGe86KUp2ZfEqSJbfOlQVhzql9xFQ",
+          "short_id": "397921f284dc112d"
+        }
+      }
+    },
+    {
+      "tag": "POPVPN 0003 🇬🇧 GB VLESS REALITY",
+      "server": "92.242.165.207",
+      "server_port": 7823,
+      "type": "vless",
+      "uuid": "6d9e8d45-d33f-49c4-9205-c89ee4144cd8",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "max.ru",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "OJLt2sJ2yh3cjr4W-smWQyjguhhtBmHY4OD9XsQoVVY",
-          "short_id": "8fdcde3347a98cd6"
+          "public_key": "MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI",
+          "short_id": "4326"
         }
       }
     },
     {
-      "tag": "POPVPN 0004 🇬🇧 GB VLESS REALITY",
-      "server": "87.58.203.36",
-      "server_port": 8443,
+      "tag": "POPVPN 0004 🇫🇷 FR VLESS REALITY",
+      "server": "cache61.fpradius.com",
+      "server_port": 443,
       "type": "vless",
-      "uuid": "9412d680-6db4-436c-ba67-13eae8fb609b",
+      "uuid": "13c3abed-9b07-4331-b473-c6ca1af0a4ad",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "nl8.zelviroi.org",
+        "server_name": "o-fr1.fpradius.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "FdZlh9FC4ay9OGnKG6K_iNqhz1I3tWDfNZhxrDYuQl8",
-          "short_id": "7da3ba09a037e956"
+          "public_key": "Ow14D1xFfemrNalDRk74_ot4UTVleDwik9uARvXKTgs",
+          "short_id": "9e698aab16ed310d"
         }
       }
     },
     {
-      "tag": "POPVPN 0005 🇦🇱 AL VLESS REALITY",
-      "server": "vpn-4b16.al1.wcloud.pw",
+      "tag": "POPVPN 0005 🇵🇱 PL VLESS TLS",
+      "server": "103.246.248.22",
       "server_port": 443,
       "type": "vless",
-      "uuid": "012c68c0-8f80-4f42-a6c3-1c30b775c2c1",
+      "uuid": "abc4a0be-7be1-4319-8c5b-0de74b82594f",
       "tls": {
         "enabled": true,
-        "server_name": "vpn-4b16.al1.wcloud.pw",
+        "server_name": "pl.reddotcorp.org",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "OFBslJZsRDzVsaHWZm2GiT6HcLaP8rMfaHIjWUXQ1x0",
-          "short_id": "dcbb245cace3e01e"
+          "fingerprint": "firefox"
         }
       }
     },
     {
-      "tag": "POPVPN 0006 🇸🇪 SE VLESS TCP",
-      "server": "angel.wowwow851.ir",
-      "server_port": 20873,
-      "type": "vless",
-      "uuid": "996371a4-91a9-475b-9638-b4491285c526"
+      "tag": "POPVPN 0006 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305",
+      "server": "18.171.135.30",
+      "server_port": 443,
+      "type": "shadowsocks",
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
     },
     {
-      "tag": "POPVPN 0007 🇳🇱 NL SS CHACHA20-IETF-POLY1305",
-      "server": "5.45.69.160",
-      "server_port": 41212,
+      "tag": "POPVPN 0007 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305",
+      "server": "35.178.6.34",
+      "server_port": 443,
       "type": "shadowsocks",
-      "method": "chacha20-ietf-poly1305",
-      "password": "2uxw8eyeklmSjAqgGOdg4z"
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4="
+    },
+    {
+      "tag": "POPVPN 0008 🇩🇪 DE SS 2022-BLAKE3-CHACHA20-POLY1305",
+      "server": "63.177.252.242",
+      "server_port": 443,
+      "type": "shadowsocks",
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "tag": "POPVPN 0009 🇨🇳 CN VMESS NONE",
+      "server": "39.108.113.127",
+      "server_port": 10086,
+      "type": "vmess",
+      "uuid": "a625d148-e988-4008-b957-e9051a6371d2",
+      "security": "auto",
+      "alter_id": 0
     }
   ],
   "route": {
@@ -195,7 +206,7 @@
   },
   "_meta": {
     "title": "POPVPN X",
-    "generated_at": "2026-12-03 19:35:22 UTC",
-    "count": 7
+    "generated_at": "2026-12-04 10:17:34 UTC",
+    "count": 9
   }
 }
