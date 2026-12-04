@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-04 10:17:34 UTC",
+  "generated_at": "2026-12-04 19:44:59 UTC",
   "version": "2.0.0",
-  "duration_ms": 646,
-  "total": 9,
-  "unique": 9,
-  "parsed": 9,
-  "raw_lines": 9,
+  "duration_ms": 1012,
+  "total": 7,
+  "unique": 7,
+  "parsed": 7,
+  "raw_lines": 7,
   "duplicates": 0,
   "invalid": 0,
   "by_protocol": {
-    "vless": 5,
-    "ss": 3,
-    "vmess": 1
+    "vless": 2,
+    "trojan": 1,
+    "ss": 4
   },
   "by_country": [
     {
@@ -19,35 +19,7 @@
       "name": "Germany",
       "flag": "🇩🇪",
       "region": "EU",
-      "count": 4
-    },
-    {
-      "code": "CN",
-      "name": "China",
-      "flag": "🇨🇳",
-      "region": "AS",
-      "count": 1
-    },
-    {
-      "code": "FI",
-      "name": "Finland",
-      "flag": "🇫🇮",
-      "region": "EU",
-      "count": 1
-    },
-    {
-      "code": "FR",
-      "name": "France",
-      "flag": "🇫🇷",
-      "region": "EU",
-      "count": 1
-    },
-    {
-      "code": "GB",
-      "name": "United Kingdom",
-      "flag": "🇬🇧",
-      "region": "EU",
-      "count": 1
+      "count": 5
     },
     {
       "code": "PL",
@@ -55,9 +27,16 @@
       "flag": "🇵🇱",
       "region": "EU",
       "count": 1
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "flag": "🇺🇸",
+      "region": "NA",
+      "count": 1
     }
   ],
-  "country_count": 6,
+  "country_count": 3,
   "sources": {
     "total": 1,
     "ok": 1,
@@ -68,17 +47,17 @@
     {
       "name": "boltnet.org",
       "url": "https://boltnet.org/m/YVJWwJp9BfQ1_cw2ag9UJw",
-      "last_configs": 9,
+      "last_configs": 7,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 642,
+      "elapsed_ms": 1008,
       "error": "",
       "success_rate": 1.0,
       "paused": false
     }
   ],
   "per_source": {
-    "boltnet.org": 9
+    "boltnet.org": 7
   },
   "cache": {
     "enabled": true,
@@ -99,15 +78,13 @@
     "avg_latency_ms": 0
   },
   "audit": {
-    "kept": 9,
+    "kept": 7,
     "dropped": 0,
     "insecure": 0,
     "private_hosts": 0,
     "placeholder_credentials": 0,
-    "warnings": {
-      "unknown-network": 1
-    },
+    "warnings": {},
     "dropped_reasons": {}
   },
-  "previous_total": 7
+  "previous_total": 9
 }
