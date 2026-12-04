@@ -1,17 +1,30 @@
 {
   "sources": {
     "https://boltnet.org/m/YVJWwJp9BfQ1_cw2ag9UJw": {
-      "attempts": 38,
-      "avg_ms": 893,
+      "attempts": 39,
+      "avg_ms": 891,
       "fail_streak": 0,
-      "last_configs": 7,
+      "last_configs": 19,
       "last_error": "",
       "last_fail_at": 0,
-      "last_ok_at": 1796413499,
+      "last_ok_at": 1796420217,
       "last_status": 200,
       "name": "boltnet.org",
       "reliability": 1.0,
-      "successes": 38
+      "successes": 39
+    },
+    "https://cdn.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.txt": {
+      "attempts": 1,
+      "avg_ms": 23,
+      "fail_streak": 0,
+      "last_configs": 275,
+      "last_error": "",
+      "last_fail_at": 0,
+      "last_ok_at": 1796420217,
+      "last_status": 200,
+      "name": "cdn.jsdelivr.net",
+      "reliability": 1.0,
+      "successes": 1
     },
     "https://gitverse.ru/api/repos/flaafix/AetrisVPN/raw/branch/master/AetrisVPN.txt": {
       "attempts": 23,
@@ -91,6 +104,19 @@
       "reliability": 1.0,
       "successes": 88
     },
+    "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/countries/US/alive_US.txt": {
+      "attempts": 1,
+      "avg_ms": 36,
+      "fail_streak": 0,
+      "last_configs": 68,
+      "last_error": "",
+      "last_fail_at": 0,
+      "last_ok_at": 1796420217,
+      "last_status": 200,
+      "name": "raw.githubusercontent.com",
+      "reliability": 1.0,
+      "successes": 1
+    },
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt": {
       "attempts": 13,
       "avg_ms": 167,
@@ -143,6 +169,32 @@
       "reliability": 1.0,
       "successes": 13
     },
+    "https://raw.githubusercontent.com/MrTelepathic/v2ray-sub/refs/heads/main/configs.txt": {
+      "attempts": 1,
+      "avg_ms": 38,
+      "fail_streak": 0,
+      "last_configs": 34,
+      "last_error": "",
+      "last_fail_at": 0,
+      "last_ok_at": 1796420217,
+      "last_status": 200,
+      "name": "raw.githubusercontent.com",
+      "reliability": 1.0,
+      "successes": 1
+    },
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub": {
+      "attempts": 1,
+      "avg_ms": 18,
+      "fail_streak": 0,
+      "last_configs": 7,
+      "last_error": "",
+      "last_fail_at": 0,
+      "last_ok_at": 1796420217,
+      "last_status": 200,
+      "name": "raw.githubusercontent.com",
+      "reliability": 1.0,
+      "successes": 1
+    },
     "https://raw.githubusercontent.com/SeyedNG/proxy/refs/heads/main/configs/proxy_configs_tested.txt": {
       "attempts": 57,
       "avg_ms": 255,
@@ -155,6 +207,45 @@
       "name": "raw.githubusercontent.com",
       "reliability": 1.0,
       "successes": 57
+    },
+    "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub10.txt": {
+      "attempts": 1,
+      "avg_ms": 34,
+      "fail_streak": 0,
+      "last_configs": 50,
+      "last_error": "",
+      "last_fail_at": 0,
+      "last_ok_at": 1796420217,
+      "last_status": 200,
+      "name": "raw.githubusercontent.com",
+      "reliability": 1.0,
+      "successes": 1
+    },
+    "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub7.txt": {
+      "attempts": 1,
+      "avg_ms": 34,
+      "fail_streak": 0,
+      "last_configs": 50,
+      "last_error": "",
+      "last_fail_at": 0,
+      "last_ok_at": 1796420217,
+      "last_status": 200,
+      "name": "raw.githubusercontent.com",
+      "reliability": 1.0,
+      "successes": 1
+    },
+    "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub8.txt": {
+      "attempts": 1,
+      "avg_ms": 34,
+      "fail_streak": 0,
+      "last_configs": 50,
+      "last_error": "",
+      "last_fail_at": 0,
+      "last_ok_at": 1796420217,
+      "last_status": 200,
+      "name": "raw.githubusercontent.com",
+      "reliability": 1.0,
+      "successes": 1
     },
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt": {
       "attempts": 13,
@@ -208,6 +299,19 @@
       "reliability": 1.0,
       "successes": 12
     },
+    "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub": {
+      "attempts": 1,
+      "avg_ms": 21,
+      "fail_streak": 0,
+      "last_configs": 33,
+      "last_error": "",
+      "last_fail_at": 0,
+      "last_ok_at": 1796420217,
+      "last_status": 200,
+      "name": "raw.githubusercontent.com",
+      "reliability": 1.0,
+      "successes": 1
+    },
     "https://raw.githubusercontent.com/inaz266/In-az-26/refs/heads/main/filtee.txt": {
       "attempts": 57,
       "avg_ms": 170,
@@ -233,6 +337,19 @@
       "name": "raw.githubusercontent.com",
       "reliability": 1.0,
       "successes": 57
+    },
+    "https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/refs/heads/main/sub.txt": {
+      "attempts": 1,
+      "avg_ms": 35,
+      "fail_streak": 0,
+      "last_configs": 409,
+      "last_error": "",
+      "last_fail_at": 0,
+      "last_ok_at": 1796420217,
+      "last_status": 200,
+      "name": "raw.githubusercontent.com",
+      "reliability": 1.0,
+      "successes": 1
     },
     "https://raw.githubusercontent.com/paranoideveloper/CoreForge-Collector4/main/subscription_base64.txt": {
       "attempts": 30,
@@ -273,6 +390,19 @@
       "reliability": 1.0,
       "successes": 57
     },
+    "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/country/FI.txt": {
+      "attempts": 1,
+      "avg_ms": 38,
+      "fail_streak": 0,
+      "last_configs": 21,
+      "last_error": "",
+      "last_fail_at": 0,
+      "last_ok_at": 1796420217,
+      "last_status": 200,
+      "name": "raw.githubusercontent.com",
+      "reliability": 1.0,
+      "successes": 1
+    },
     "https://shadowmere.xyz/api/b64sub/": {
       "attempts": 56,
       "avg_ms": 568,
@@ -287,5 +417,5 @@
       "successes": 13
     }
   },
-  "updated_at": 1796413499
+  "updated_at": 1796420229
 }
