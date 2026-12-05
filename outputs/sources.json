@@ -122,11 +122,11 @@
   {
     "url": "https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/refs/heads/main/sub.txt",
     "name": "raw.githubusercontent.com",
-    "attempts": 2,
+    "attempts": 3,
     "success_rate": 1.0,
     "fail_streak": 0,
-    "last_configs": 369,
-    "avg_ms": 143,
+    "last_configs": 400,
+    "avg_ms": 125,
     "reliability": 1.0,
     "last_error": "",
     "paused": false
@@ -146,11 +146,11 @@
   {
     "url": "https://cdn.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.txt",
     "name": "cdn.jsdelivr.net",
-    "attempts": 2,
+    "attempts": 3,
     "success_rate": 1.0,
     "fail_streak": 0,
     "last_configs": 282,
-    "avg_ms": 50,
+    "avg_ms": 52,
     "reliability": 1.0,
     "last_error": "",
     "paused": false
@@ -218,11 +218,11 @@
   {
     "url": "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/countries/US/alive_US.txt",
     "name": "raw.githubusercontent.com",
-    "attempts": 2,
+    "attempts": 3,
     "success_rate": 1.0,
     "fail_streak": 0,
-    "last_configs": 100,
-    "avg_ms": 97,
+    "last_configs": 80,
+    "avg_ms": 105,
     "reliability": 1.0,
     "last_error": "",
     "paused": false
@@ -266,11 +266,11 @@
   {
     "url": "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub10.txt",
     "name": "raw.githubusercontent.com",
-    "attempts": 2,
+    "attempts": 3,
     "success_rate": 1.0,
     "fail_streak": 0,
     "last_configs": 50,
-    "avg_ms": 71,
+    "avg_ms": 100,
     "reliability": 1.0,
     "last_error": "",
     "paused": false
@@ -278,11 +278,11 @@
   {
     "url": "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub7.txt",
     "name": "raw.githubusercontent.com",
-    "attempts": 2,
+    "attempts": 3,
     "success_rate": 1.0,
     "fail_streak": 0,
     "last_configs": 50,
-    "avg_ms": 82,
+    "avg_ms": 106,
     "reliability": 1.0,
     "last_error": "",
     "paused": false
@@ -290,11 +290,11 @@
   {
     "url": "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub8.txt",
     "name": "raw.githubusercontent.com",
-    "attempts": 2,
+    "attempts": 3,
     "success_rate": 1.0,
     "fail_streak": 0,
     "last_configs": 50,
-    "avg_ms": 70,
+    "avg_ms": 91,
     "reliability": 1.0,
     "last_error": "",
     "paused": false
@@ -314,23 +314,11 @@
   {
     "url": "https://raw.githubusercontent.com/MrTelepathic/v2ray-sub/refs/heads/main/configs.txt",
     "name": "raw.githubusercontent.com",
-    "attempts": 2,
+    "attempts": 3,
     "success_rate": 1.0,
     "fail_streak": 0,
     "last_configs": 34,
-    "avg_ms": 83,
-    "reliability": 1.0,
-    "last_error": "",
-    "paused": false
-  },
-  {
-    "url": "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub",
-    "name": "raw.githubusercontent.com",
-    "attempts": 2,
-    "success_rate": 1.0,
-    "fail_streak": 0,
-    "last_configs": 33,
-    "avg_ms": 68,
+    "avg_ms": 108,
     "reliability": 1.0,
     "last_error": "",
     "paused": false
@@ -338,11 +326,23 @@
   {
     "url": "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/country/FI.txt",
     "name": "raw.githubusercontent.com",
-    "attempts": 2,
+    "attempts": 3,
     "success_rate": 1.0,
     "fail_streak": 0,
     "last_configs": 21,
-    "avg_ms": 77,
+    "avg_ms": 91,
+    "reliability": 1.0,
+    "last_error": "",
+    "paused": false
+  },
+  {
+    "url": "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub",
+    "name": "raw.githubusercontent.com",
+    "attempts": 3,
+    "success_rate": 1.0,
+    "fail_streak": 0,
+    "last_configs": 19,
+    "avg_ms": 62,
     "reliability": 1.0,
     "last_error": "",
     "paused": false
@@ -350,11 +350,11 @@
   {
     "url": "https://boltnet.org/m/YVJWwJp9BfQ1_cw2ag9UJw",
     "name": "boltnet.org",
-    "attempts": 40,
+    "attempts": 41,
     "success_rate": 1.0,
     "fail_streak": 0,
-    "last_configs": 20,
-    "avg_ms": 871,
+    "last_configs": 13,
+    "avg_ms": 904,
     "reliability": 1.0,
     "last_error": "",
     "paused": false
@@ -362,11 +362,11 @@
   {
     "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
     "name": "raw.githubusercontent.com",
-    "attempts": 2,
+    "attempts": 3,
     "success_rate": 1.0,
     "fail_streak": 0,
-    "last_configs": 10,
-    "avg_ms": 43,
+    "last_configs": 9,
+    "avg_ms": 45,
     "reliability": 1.0,
     "last_error": "",
     "paused": false
