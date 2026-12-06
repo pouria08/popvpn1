@@ -2,11 +2,12 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://a5ac4482-917b-4739-b199-2602b0d685c1@3.112.4.195:26658?security=reality&encryption=none&pbk=gkC4bB22x9sMejCl1W4CtDLgC9I-4OsSnFRLIgG1Vy8&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.sony.com&sid=195a9d288a47ce46#POPVPN 0052 🇯🇵 JP VLESS REALITY
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@193.111.30.37:443?sni=jp3.yohototo.top&type=ws&host=jp3.yohototo.top&path=/tyxywsfp=unsafe&security=tls#POPVPN 0246 🇯🇵 JP VLESS WS
-vless://fbef0181-7398-41da-9862-98344df04ad4@www.visa.com.hk:443?sni=jp-osa.862400.xyz&type=ws&host=jp-osa.862400.xyz&path=/announcementfp=random&security=tls#POPVPN 0302 🇯🇵 JP VLESS WS
-vless://aa24026d-9542-4357-8625-3f04653fc4bd@57.181.38.2:59826?encryption=none&type=tcp&security=reality&headerType=none&sni=www.nvidia.com&fp=chrome&allowInsecure=1&pbk=H-Ule2FFFI4MFSowspFPAC5SYb_gW9IE0isIZY8Ix3w&sid=2c35f2ac05bf15a0&spx=/&flow=xtls-rprx-vision#POPVPN 0518 🇯🇵 JP VLESS REALITY
-vmess://eyJhZGQiOiAiMTY4LjEzOC40My43NSIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICJOb25lIiwgImlkIjogIjExYzM2MjdmLTMxZTgtNDY5NS1kZmJkLTM0MDc2ZTJmMWY1ZCIsICJpbnNlY3VyZSI6ICIwIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9jY3R2MTMubTN1OCIsICJwY3MiOiAiIiwgInBvcnQiOiAiODAiLCAicHMiOiAiUE9QVlBOIDA1NTQg8J+Hr/Cfh7UgSlAgVk1FU1MgV1MiLCAic2N5IjogImF1dG8iLCAic25pIjogIiIsICJ0bHMiOiAiIiwgInR5cGUiOiAiIiwgInYiOiAiMiIsICJ2Y24iOiAiIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlfQ==
-vless://394f6981-a782-4779-9a85-e6cf22935d93@178.249.213.177:8443?allowInsecure=1&encryption=none&security=tls&sni=jp1.fromblancwithlove.com&type=tcp#POPVPN 0619 🇯🇵 JP VLESS TLS
-ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg==@84.247.155.196:80#POPVPN 0686 🇯🇵 JP SS AES-256-GCM
-vmess://eyJhZGQiOiAiMTcyLjExMS4xNDYuNjQiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogIjA1YjhjNzgzLTdmNTktNDdmOS05OTIzLTA2YTQ2NTY3OWY2YSIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvdm1lc3MvIiwgInBvcnQiOiA4MCwgInBzIjogIlBPUFZQTiAwNzY1IPCfh6/wn4e1IEpQIFZNRVNTIEFVVE8iLCAidGxzIjogIiIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==
+vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.64.152.19:443?sni=jp3.yohototo.top&type=ws&host=jp3.yohototo.top&path=/tyxywsfp=unsafe&security=tls#POPVPN 0155 🇯🇵 JP VLESS WS
+vless://fbef0181-7398-41da-9862-98344df04ad4@www.visa.com.hk:443?sni=jp-osa.862400.xyz&type=ws&host=jp-osa.862400.xyz&path=/announcementfp=random&security=tls#POPVPN 0195 🇯🇵 JP VLESS WS
+hysteria2://u63SxILNwtrQZ7Y1ZrFaZfsA@8.211.175.236:8443?insecure=1#POPVPN 0292 🇯🇵 JP HY2 TLS
+hysteria2://V_PzBLuAVI339iLj3pn7Opbd@starlink-jp4.1card.cc:443?insecure=1&sni=www.cloudflare.com#POPVPN 0304 🇯🇵 JP HY2 TLS
+hysteria2://V_PzBLuAVI339iLj3pn7Opbd@starlink-jp7.1card.cc:443?insecure=1&sni=www.cloudflare.com#POPVPN 0305 🇯🇵 JP HY2 TLS
+vmess://eyJ2IjogIjIiLCAicHMiOiAiUE9QVlBOIDA0Mzkg8J+Hr/Cfh7UgSlAgVk1FU1MgV1MiLCAiYWRkIjogIjE2OC4xMTAuNjMuMjQ3IiwgInBvcnQiOiA4MDgxLCAiaWQiOiAiYzNiZGUyOTYtOGU0NC00YjhjLWEzMjUtNTc3ZDViM2NjN2M4IiwgImFpZCI6IDAsICJzY3kiOiAiYXV0byIsICJuZXQiOiAid3MiLCAidHlwZSI6ICIiLCAidGxzIjogIiIsICJwYXRoIjogIi92bGVzcyIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZX0=
+ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg==@84.247.155.196:80#POPVPN 0507 🇯🇵 JP SS AES-256-GCM
+trojan://V_PzBLuAVI339iLj3pn7Opbd@starlink-jp5.1card.cc:443?allowInsecure=1&sni=www.cloudflare.com#POPVPN 0515 🇯🇵 JP TROJAN TLS
+ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#POPVPN 0547 🇯🇵 JP SS AES-256-GCM

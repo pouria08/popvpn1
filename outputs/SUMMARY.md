@@ -1,34 +1,34 @@
-![Total](https://img.shields.io/badge/CONFIGS-862-7c3aed?style=flat-square) | ![VLESS](https://img.shields.io/badge/VLESS-489-8b5cf6?style=flat-square) | ![VMess](https://img.shields.io/badge/VMess-69-3b82f6?style=flat-square) | ![Trojan](https://img.shields.io/badge/Trojan-100-f97316?style=flat-square) | ![SS](https://img.shields.io/badge/Shadowsocks-127-22c55e?style=flat-square) | ![Sources](https://img.shields.io/badge/SOURCES-11%2F11-06b6d4?style=flat-square) | ![Countries](https://img.shields.io/badge/COUNTRIES-46-eab308?style=flat-square)
+![Total](https://img.shields.io/badge/CONFIGS-637-7c3aed?style=flat-square) | ![VLESS](https://img.shields.io/badge/VLESS-336-8b5cf6?style=flat-square) | ![VMess](https://img.shields.io/badge/VMess-52-3b82f6?style=flat-square) | ![Trojan](https://img.shields.io/badge/Trojan-27-f97316?style=flat-square) | ![SS](https://img.shields.io/badge/Shadowsocks-121-22c55e?style=flat-square) | ![Sources](https://img.shields.io/badge/SOURCES-11%2F11-06b6d4?style=flat-square) | ![Countries](https://img.shields.io/badge/COUNTRIES-36-eab308?style=flat-square)
 
-**Last update:** `2026-12-06 12:05:40 UTC` · **862 configs** (+30 vs previous run)
+**Last update:** `2026-12-06 20:38:51 UTC` · **637 configs** (-225 vs previous run)
 
 | Protocol | Configs | Share |
 | --- | ---: | ---: |
-| VLESS | 489 | 56.7% |
-| SS | 127 | 14.7% |
-| TROJAN | 100 | 11.6% |
-| HY2 | 77 | 8.9% |
-| VMESS | 69 | 8.0% |
+| VLESS | 336 | 52.7% |
+| SS | 121 | 19.0% |
+| HY2 | 101 | 15.9% |
+| VMESS | 52 | 8.2% |
+| TROJAN | 27 | 4.2% |
 
 | Top countries | Configs |
 | --- | ---: |
-| 🏳️ GLOBAL / Unknown | 340 |
-| 🇺🇸 United States | 150 |
-| 🇩🇪 Germany | 53 |
-| 🇳🇱 Netherlands | 40 |
-| 🇸🇬 Singapore | 28 |
-| 🇫🇷 France | 26 |
-| 🇬🇧 United Kingdom | 26 |
-| 🇫🇮 Finland | 24 |
+| 🏳️ GLOBAL / Unknown | 322 |
+| 🇺🇸 United States | 98 |
+| 🇫🇮 Finland | 26 |
+| 🇩🇪 Germany | 25 |
+| 🇳🇱 Netherlands | 21 |
+| 🇸🇬 Singapore | 21 |
+| 🇫🇷 France | 13 |
+| 🇬🇧 United Kingdom | 13 |
 
 <details><summary><b>Pipeline health</b></summary>
 
 - sources: **11/11** ok, 0 failed, 0 auto-paused
-- duplicates removed: **230**
-- invalid lines skipped: **4**
+- duplicates removed: **215**
+- invalid lines skipped: **3**
 - HTTP cache hit rate: **0%**
-- security flags: **95** insecure, **25** private hosts
-- run duration: **1305 ms**
+- security flags: **33** insecure, **23** private hosts
+- run duration: **1346 ms**
 
 </details>
 
@@ -37,52 +37,42 @@
 <details><summary><b>🌍 همهٔ لینک‌های کشورها در آخرین اجرا — Copyable</b></summary>
 
 ```text
-🏳️ GLOBAL / Unknown (340): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/global.txt
-🇺🇸 United States (150): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/us.txt
-🇩🇪 Germany (53): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/de.txt
-🇳🇱 Netherlands (40): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/nl.txt
-🇸🇬 Singapore (28): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/sg.txt
-🇫🇷 France (26): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/fr.txt
-🇬🇧 United Kingdom (26): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/gb.txt
-🇫🇮 Finland (24): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/fi.txt
-🇨🇦 Canada (19): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/ca.txt
-🇮🇹 Italy (18): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/it.txt
-🇭🇰 Hong Kong (13): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/hk.txt
-🇲🇾 Malaysia (13): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/my.txt
-🇸🇪 Sweden (13): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/se.txt
-🇨🇭 Switzerland (9): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/ch.txt
-🇵🇱 Poland (9): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/pl.txt
-🇷🇺 Russia (9): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/ru.txt
-🇯🇵 Japan (8): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/jp.txt
-🇹🇼 Taiwan (8): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/tw.txt
-🇨🇳 China (4): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/cn.txt
-🇪🇸 Spain (4): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/es.txt
-🇰🇷 South Korea (4): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/kr.txt
-🇹🇷 Türkiye (4): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/tr.txt
-🇦🇹 Austria (3): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/at.txt
-🇦🇺 Australia (3): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/au.txt
-🇧🇾 Belarus (3): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/by.txt
-🇬🇪 Georgia (3): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/ge.txt
-🇮🇳 India (3): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/in.txt
-🇱🇹 Lithuania (3): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/lt.txt
-🇦🇪 United Arab Emirates (2): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/ae.txt
-🇮🇸 Iceland (2): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/is.txt
-🇱🇻 Latvia (2): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/lv.txt
+🏳️ GLOBAL / Unknown (322): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/global.txt
+🇺🇸 United States (98): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/us.txt
+🇫🇮 Finland (26): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/fi.txt
+🇩🇪 Germany (25): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/de.txt
+🇳🇱 Netherlands (21): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/nl.txt
+🇸🇬 Singapore (21): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/sg.txt
+🇫🇷 France (13): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/fr.txt
+🇬🇧 United Kingdom (13): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/gb.txt
+🇮🇹 Italy (13): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/it.txt
+🇨🇦 Canada (10): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/ca.txt
+🇯🇵 Japan (9): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/jp.txt
+🇭🇰 Hong Kong (8): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/hk.txt
+🇸🇪 Sweden (7): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/se.txt
+🇰🇷 South Korea (6): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/kr.txt
+🇨🇭 Switzerland (4): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/ch.txt
+🇮🇳 India (4): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/in.txt
+🇵🇱 Poland (4): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/pl.txt
+🇹🇼 Taiwan (4): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/tw.txt
+🇪🇸 Spain (3): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/es.txt
+🇲🇾 Malaysia (3): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/my.txt
+🇷🇺 Russia (3): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/ru.txt
+🇦🇹 Austria (2): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/at.txt
+🇧🇾 Belarus (2): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/by.txt
+🇮🇱 Israel (2): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/il.txt
 🇻🇳 Vietnam (2): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/vn.txt
+🇿🇦 South Africa (2): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/za.txt
 🇦🇱 Albania (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/al.txt
+🇧🇦 Bosnia (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/ba.txt
 🇧🇬 Bulgaria (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/bg.txt
-🇨🇿 Czechia (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/cz.txt
+🇧🇷 Brazil (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/br.txt
+🇨🇱 Chile (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/cl.txt
 🇪🇪 Estonia (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/ee.txt
-🇪🇬 Egypt (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/eg.txt
-🇬🇭 Ghana (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/gh.txt
-🇮🇱 Israel (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/il.txt
-🇮🇷 Iran (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/ir.txt
-🇰🇿 Kazakhstan (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/kz.txt
+🇮🇩 Indonesia (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/id.txt
 🇱🇰 Sri Lanka (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/lk.txt
-🇴🇲 Oman (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/om.txt
-🇷🇸 Serbia (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/rs.txt
+🇷🇴 Romania (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/ro.txt
 🇸🇦 Saudi Arabia (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/sa.txt
-🇹🇭 Thailand (1): https://raw.githubusercontent.com/pouria08/popvpn1/main/outputs/by-country/th.txt
 ```
 
 </details>
