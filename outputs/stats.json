@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-05 20:38:02 UTC",
+  "generated_at": "2026-12-06 02:23:44 UTC",
   "version": "2.0.0",
-  "duration_ms": 854,
-  "total": 802,
-  "unique": 802,
-  "parsed": 1012,
-  "raw_lines": 1023,
-  "duplicates": 210,
-  "invalid": 11,
+  "duration_ms": 971,
+  "total": 832,
+  "unique": 832,
+  "parsed": 1061,
+  "raw_lines": 1066,
+  "duplicates": 229,
+  "invalid": 5,
   "by_protocol": {
-    "vless": 465,
-    "trojan": 98,
+    "vless": 493,
+    "trojan": 103,
     "vmess": 53,
     "hy2": 60,
-    "ss": 126
+    "ss": 123
   },
   "by_country": [
     {
@@ -21,14 +21,21 @@
       "name": "Unknown",
       "flag": "🏳️",
       "region": "",
-      "count": 347
+      "count": 335
     },
     {
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
       "region": "NA",
-      "count": 134
+      "count": 166
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "flag": "🇩🇪",
+      "region": "EU",
+      "count": 41
     },
     {
       "code": "NL",
@@ -38,37 +45,30 @@
       "count": 36
     },
     {
-      "code": "DE",
-      "name": "Germany",
-      "flag": "🇩🇪",
-      "region": "EU",
-      "count": 35
-    },
-    {
       "code": "SG",
       "name": "Singapore",
       "flag": "🇸🇬",
       "region": "AS",
-      "count": 25
-    },
-    {
-      "code": "FI",
-      "name": "Finland",
-      "flag": "🇫🇮",
-      "region": "EU",
-      "count": 24
+      "count": 27
     },
     {
       "code": "GB",
       "name": "United Kingdom",
       "flag": "🇬🇧",
       "region": "EU",
-      "count": 24
+      "count": 25
     },
     {
       "code": "FR",
       "name": "France",
       "flag": "🇫🇷",
+      "region": "EU",
+      "count": 23
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "flag": "🇫🇮",
       "region": "EU",
       "count": 22
     },
@@ -129,18 +129,18 @@
       "count": 7
     },
     {
+      "code": "RU",
+      "name": "Russia",
+      "flag": "🇷🇺",
+      "region": "",
+      "count": 7
+    },
+    {
       "code": "TW",
       "name": "Taiwan",
       "flag": "🇹🇼",
       "region": "AS",
       "count": 7
-    },
-    {
-      "code": "RU",
-      "name": "Russia",
-      "flag": "🇷🇺",
-      "region": "",
-      "count": 5
     },
     {
       "code": "CN",
@@ -339,7 +339,7 @@
       "last_configs": 2,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 763,
+      "elapsed_ms": 880,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -349,8 +349,8 @@
       "url": "https://cdn.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.txt",
       "last_configs": 312,
       "ok": true,
-      "from_cache": false,
-      "elapsed_ms": 86,
+      "from_cache": true,
+      "elapsed_ms": 130,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -358,10 +358,10 @@
     {
       "name": "raw.githubusercontent.com",
       "url": "https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/refs/heads/main/sub.txt",
-      "last_configs": 393,
+      "last_configs": 365,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 90,
+      "elapsed_ms": 129,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -369,10 +369,10 @@
     {
       "name": "raw.githubusercontent.com",
       "url": "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/country/FI.txt",
-      "last_configs": 23,
+      "last_configs": 22,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 175,
+      "elapsed_ms": 190,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -383,7 +383,7 @@
       "last_configs": 50,
       "ok": true,
       "from_cache": true,
-      "elapsed_ms": 118,
+      "elapsed_ms": 157,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -394,7 +394,7 @@
       "last_configs": 34,
       "ok": true,
       "from_cache": true,
-      "elapsed_ms": 94,
+      "elapsed_ms": 161,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -402,10 +402,10 @@
     {
       "name": "raw.githubusercontent.com",
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
-      "last_configs": 7,
+      "last_configs": 11,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 59,
+      "elapsed_ms": 126,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -413,10 +413,10 @@
     {
       "name": "raw.githubusercontent.com",
       "url": "https://raw.githubusercontent.com/free-nodes/v2rayfree/main/sub",
-      "last_configs": 17,
+      "last_configs": 55,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 57,
+      "elapsed_ms": 121,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -427,7 +427,7 @@
       "last_configs": 50,
       "ok": true,
       "from_cache": true,
-      "elapsed_ms": 92,
+      "elapsed_ms": 152,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -438,7 +438,7 @@
       "last_configs": 50,
       "ok": true,
       "from_cache": true,
-      "elapsed_ms": 103,
+      "elapsed_ms": 152,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -446,10 +446,10 @@
     {
       "name": "raw.githubusercontent.com",
       "url": "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/countries/US/alive_US.txt",
-      "last_configs": 74,
+      "last_configs": 110,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 93,
+      "elapsed_ms": 168,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -458,7 +458,7 @@
   "per_source": {
     "boltnet.org": 2,
     "cdn.jsdelivr.net": 312,
-    "raw.githubusercontent.com": 74
+    "raw.githubusercontent.com": 110
   },
   "cache": {
     "enabled": true,
@@ -479,18 +479,18 @@
     "avg_latency_ms": 0
   },
   "audit": {
-    "kept": 802,
+    "kept": 832,
     "dropped": 0,
     "insecure": 95,
     "private_hosts": 25,
     "placeholder_credentials": 4,
     "warnings": {
-      "unknown-network": 102,
+      "unknown-network": 100,
       "allow-insecure": 95,
       "private-host": 25,
       "weak-credential": 4
     },
     "dropped_reasons": {}
   },
-  "previous_total": 782
+  "previous_total": 802
 }

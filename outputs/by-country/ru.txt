@@ -2,8 +2,10 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://69b578b6-6167-447d-a82c-033928da5e03@212.233.122.244:443?flow=xtls-rprx-vision&encryption=none&type=tcp&security=reality&fp=chrome&sni=static.rutube.ru&pbk=1BAG3ZcDThZ_tEFyPAaxh5EfY5RyK8D8CIHplP-qXmc&sid=9a62a7103e3791eb#POPVPN 0047 🇷🇺 RU VLESS REALITY
-vless://5e8ee155-0962-4307-98f2-b65f6bbbd5bb@213.108.2.130:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=c9eCHF41FReFLIdarpg8M5edw4_E133EJBzrvYS02Ck&security=reality&sid=cd9a5f0edff48da4&sni=cloudflare.com&type=tcp#POPVPN 0049 🇷🇺 RU VLESS REALITY
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?sni=xssite.webredirect.org&type=grpc&serviceName=grpc-ru&fp=random&security=tls#POPVPN 0192 🇷🇺 RU VLESS GRPC
-ss://YWVzLTEyOC1nY206Y2swNVdHUnZOSFJCYUVOVFJWUTVhR3AyYURWcWFtZ3djelV5U1hKalZYWjRhRmRUU1doQmJFMVZSR3RhWTNCNVNsYzFNa1E1VUhOT1ExVndVMVpKT0E9PQ@88.218.168.117:56059#POPVPN 0628 🇷🇺 RU SS AES-128-GCM
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpWVmxBZmY3N0NuQVU0M0FvYzVqMTVZ@90.156.203.62:5112#POPVPN 0629 🇷🇺 RU SS CHACHA20-IETF-POLY1305
+vless://69b578b6-6167-447d-a82c-033928da5e03@212.233.122.244:443?flow=xtls-rprx-vision&encryption=none&type=tcp&security=reality&fp=chrome&sni=static.rutube.ru&pbk=1BAG3ZcDThZ_tEFyPAaxh5EfY5RyK8D8CIHplP-qXmc&sid=9a62a7103e3791eb#POPVPN 0051 🇷🇺 RU VLESS REALITY
+vless://5e8ee155-0962-4307-98f2-b65f6bbbd5bb@213.108.2.130:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&pbk=c9eCHF41FReFLIdarpg8M5edw4_E133EJBzrvYS02Ck&security=reality&sid=cd9a5f0edff48da4&sni=cloudflare.com&type=tcp#POPVPN 0053 🇷🇺 RU VLESS REALITY
+vless://9a14a0b0-fe92-4d5e-aeb6-2367c8440207@48.102.213.255:443?security=tls&type=xhttp&path=%2F3d1dff6cb6b2&host=ru1.meowcat.me&packetEncoding=xudp&alpn=h2&sni=ru1.meowcat.me&fp=chrome&mode=auto&encryption=none#POPVPN 0163 🇷🇺 RU VLESS XHTTP
+vless://9a14a0b0-fe92-4d5e-aeb6-2367c8440207@ru1.meowcat.me:443?security=tls&type=xhttp&path=%2F3d1dff6cb6b2&host=ru1.meowcat.me&packetEncoding=none&alpn=h2&sni=ru1.meowcat.me&fp=chrome&mode=auto#POPVPN 0191 🇷🇺 RU VLESS XHTTP
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?sni=xssite.webredirect.org&type=grpc&serviceName=grpc-ru&fp=random&security=tls#POPVPN 0207 🇷🇺 RU VLESS GRPC
+ss://YWVzLTEyOC1nY206Y2swNVdHUnZOSFJCYUVOVFJWUTVhR3AyYURWcWFtZ3djelV5U1hKalZYWjRhRmRUU1doQmJFMVZSR3RhWTNCNVNsYzFNa1E1VUhOT1ExVndVMVpKT0E9PQ@88.218.168.117:56059#POPVPN 0665 🇷🇺 RU SS AES-128-GCM
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpWVmxBZmY3N0NuQVU0M0FvYzVqMTVZ@90.156.203.62:5112#POPVPN 0666 🇷🇺 RU SS CHACHA20-IETF-POLY1305
