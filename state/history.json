@@ -1,22 +1,6 @@
 {
- "updated_at": 1796589531,
+ "updated_at": 1796611054,
  "runs": [
-  {
-   "at": 1791050392,
-   "total": 546,
-   "by_protocol": {
-    "vless": 345,
-    "trojan": 76,
-    "vmess": 40,
-    "hy2": 4,
-    "ss": 81
-   },
-   "sources_ok": 5,
-   "sources_total": 5,
-   "alive": 0,
-   "countries": 40,
-   "duration_ms": 392
-  },
   {
    "at": 1791062594,
    "total": 552,
@@ -3655,6 +3639,22 @@
    "alive": 0,
    "countries": 36,
    "duration_ms": 1346
+  },
+  {
+   "at": 1796611054,
+   "total": 791,
+   "by_protocol": {
+    "vless": 494,
+    "trojan": 31,
+    "vmess": 40,
+    "hy2": 106,
+    "ss": 120
+   },
+   "sources_ok": 11,
+   "sources_total": 11,
+   "alive": 0,
+   "countries": 36,
+   "duration_ms": 1000
   }
  ]
 }
