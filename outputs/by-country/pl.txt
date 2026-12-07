@@ -2,9 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@153.56.231.249:443?allowInsecure=0&sni=b1fca7g.pl11.hopnode.icu&type=grpc&serviceName=9de69a52a650&fp=chrome&security=tls#POPVPN 0189 🇵🇱 PL VLESS GRPC
-vless://3f726ef3-1385-4715-9ca8-f3513c687240@89.40.1.66:443?allowInsecure=0&sni=4f008dg.pl9.nodegate.club&type=grpc&serviceName=c93d46252fef&fp=firefox&security=tls#POPVPN 0196 🇵🇱 PL VLESS GRPC
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?sni=www.cloudflare.com&flow=xtls-rprx-vision&fp=safari&security=tls#POPVPN 0265 🇵🇱 PL VLESS TLS
-vless://5de0c218-0138-45d8-94d2-c2c3f37a1a6d@94.183.234.245:443?sni=www.bing.com&flow=xtls-rprx-vision&fp=qq&security=tls#POPVPN 0269 🇵🇱 PL VLESS TLS
-vless://4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11@media-pl2.starmy.store:443?sni=pl2.nfnpx.online&flow=xtls-rprx-vision-udp443&fp=firefox&security=tls#POPVPN 0278 🇵🇱 PL VLESS TLS
-hysteria2://26a4d668-904e-4fe9-874c-66860c593549@pl-reserv.alderfield.apruxdomain.xyz:443?insecure=0&sni=pl-reserv.alderfield.apruxdomain.xyz&obfs=&obfs-password=#POPVPN 0431 🇵🇱 PL HY2 TLS
+vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@153.56.231.249:443?sni=b1fca7g.pl11.hopnode.icu&type=grpc&serviceName=9de69a52a650&fp=firefox&security=tls#POPVPN 0187 🇵🇱 PL VLESS GRPC
+vless://3f726ef3-1385-4715-9ca8-f3513c687240@4f008dg.pl9.nodegate.club:443?sni=4f008dg.pl9.nodegate.club&type=grpc&serviceName=c93d46252fef&fp=firefox&security=tls#POPVPN 0190 🇵🇱 PL VLESS GRPC
+vless://3f726ef3-1385-4715-9ca8-f3513c687240@89.40.1.66:443?sni=4f008dg.pl9.nodegate.club&type=grpc&serviceName=c93d46252fef&fp=firefox&security=tls#POPVPN 0193 🇵🇱 PL VLESS GRPC
+hysteria2://26a4d668-904e-4fe9-874c-66860c593549@pl-reserv.alderfield.apruxdomain.xyz:443?insecure=1&sni=pl-reserv.alderfield.apruxdomain.xyz#POPVPN 0410 🇵🇱 PL HY2 TLS
