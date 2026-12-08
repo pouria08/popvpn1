@@ -2,6 +2,9 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://319d5ffb-57e8-4bbd-ac0c-5d55d0c253de@47.80.19.173:2053?sni=gateway.icloud.com&flow=xtls-rprx-vision&fp=chrome&security=tls#POPVPN 0251 🇰🇷 KR VLESS TLS
-vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?type=ws&path=/#POPVPN 0518 🇰🇷 KR VLESS WS
-ss://YWVzLTI1Ni1nY206cXBvd2lfdmlwX3R1bm5lbF8yMDI2X3NlY3VyZQ==@211.233.33.228:8388#POPVPN 0584 🇰🇷 KR SS AES-256-GCM
+vless://7e68e32f-8015-4f37-9082-70e8b0b58043@3.35.133.118:443?sni=jupyter.humax-parcs.com&flow=xtls-rprx-vision&fp=chrome&security=tls#POPVPN 0270 🇰🇷 KR VLESS TLS
+vless://319d5ffb-57e8-4bbd-ac0c-5d55d0c253de@47.80.19.173:2053?sni=gateway.icloud.com&flow=xtls-rprx-vision&fp=chrome&security=tls#POPVPN 0275 🇰🇷 KR VLESS TLS
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@3.35.133.118:443?insecure=1&sni=www.bing.com#POPVPN 0435 🇰🇷 KR HY2 TLS
+vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?type=ws&path=/#POPVPN 0549 🇰🇷 KR VLESS WS
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMjI0Mg==@115.161.136.145:10099#POPVPN 0583 🇰🇷 KR SS CHACHA20-IETF-POLY1305
+ss://YWVzLTI1Ni1nY206cXBvd2lfdmlwX3R1bm5lbF8yMDI2X3NlY3VyZQ==@211.233.33.228:8388#POPVPN 0615 🇰🇷 KR SS AES-256-GCM
