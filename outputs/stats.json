@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-09 01:54:15 UTC",
+  "generated_at": "2026-12-09 14:59:05 UTC",
   "version": "2.0.0",
-  "duration_ms": 998,
-  "total": 778,
-  "unique": 778,
-  "parsed": 973,
-  "raw_lines": 981,
-  "duplicates": 195,
+  "duration_ms": 1100,
+  "total": 774,
+  "unique": 774,
+  "parsed": 1000,
+  "raw_lines": 1008,
+  "duplicates": 226,
   "invalid": 8,
   "by_protocol": {
-    "vless": 529,
-    "trojan": 22,
-    "vmess": 47,
-    "hy2": 69,
-    "ss": 111
+    "vless": 527,
+    "trojan": 18,
+    "hy2": 71,
+    "vmess": 43,
+    "ss": 115
   },
   "by_country": [
     {
@@ -21,28 +21,28 @@
       "name": "Unknown",
       "flag": "🏳️",
       "region": "",
-      "count": 398
+      "count": 415
     },
     {
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
       "region": "NA",
-      "count": 139
+      "count": 121
     },
     {
       "code": "FI",
       "name": "Finland",
       "flag": "🇫🇮",
       "region": "EU",
-      "count": 45
+      "count": 44
     },
     {
       "code": "DE",
       "name": "Germany",
       "flag": "🇩🇪",
       "region": "EU",
-      "count": 35
+      "count": 32
     },
     {
       "code": "NL",
@@ -70,7 +70,14 @@
       "name": "United Kingdom",
       "flag": "🇬🇧",
       "region": "EU",
-      "count": 14
+      "count": 13
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "flag": "🇨🇦",
+      "region": "NA",
+      "count": 11
     },
     {
       "code": "IT",
@@ -78,13 +85,6 @@
       "flag": "🇮🇹",
       "region": "EU",
       "count": 11
-    },
-    {
-      "code": "CA",
-      "name": "Canada",
-      "flag": "🇨🇦",
-      "region": "NA",
-      "count": 9
     },
     {
       "code": "HK",
@@ -259,10 +259,10 @@
     {
       "name": "boltnet.org",
       "url": "https://boltnet.org/m/YVJWwJp9BfQ1_cw2ag9UJw",
-      "last_configs": 4,
+      "last_configs": 2,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 899,
+      "elapsed_ms": 970,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -272,8 +272,8 @@
       "url": "https://cdn.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.txt",
       "last_configs": 311,
       "ok": true,
-      "from_cache": false,
-      "elapsed_ms": 72,
+      "from_cache": true,
+      "elapsed_ms": 51,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -281,10 +281,10 @@
     {
       "name": "raw.githubusercontent.com",
       "url": "https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/refs/heads/main/sub.txt",
-      "last_configs": 382,
+      "last_configs": 433,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 138,
+      "elapsed_ms": 71,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -294,8 +294,8 @@
       "url": "https://raw.githubusercontent.com/sakha1370/OpenRay/main/output/country/FI.txt",
       "last_configs": 48,
       "ok": true,
-      "from_cache": false,
-      "elapsed_ms": 130,
+      "from_cache": true,
+      "elapsed_ms": 86,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -305,8 +305,8 @@
       "url": "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub7.txt",
       "last_configs": 19,
       "ok": true,
-      "from_cache": false,
-      "elapsed_ms": 148,
+      "from_cache": true,
+      "elapsed_ms": 91,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -317,7 +317,7 @@
       "last_configs": 34,
       "ok": true,
       "from_cache": true,
-      "elapsed_ms": 155,
+      "elapsed_ms": 81,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -325,10 +325,10 @@
     {
       "name": "raw.githubusercontent.com",
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
-      "last_configs": 16,
+      "last_configs": 8,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 112,
+      "elapsed_ms": 63,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -339,7 +339,7 @@
       "last_configs": 61,
       "ok": true,
       "from_cache": true,
-      "elapsed_ms": 130,
+      "elapsed_ms": 50,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -350,7 +350,7 @@
       "last_configs": 0,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 171,
+      "elapsed_ms": 92,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -361,7 +361,7 @@
       "last_configs": 0,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 153,
+      "elapsed_ms": 73,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -369,19 +369,19 @@
     {
       "name": "raw.githubusercontent.com",
       "url": "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/countries/US/alive_US.txt",
-      "last_configs": 98,
+      "last_configs": 84,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 59,
+      "elapsed_ms": 88,
       "error": "",
       "success_rate": 1.0,
       "paused": false
     }
   ],
   "per_source": {
-    "boltnet.org": 4,
+    "boltnet.org": 2,
     "cdn.jsdelivr.net": 311,
-    "raw.githubusercontent.com": 98
+    "raw.githubusercontent.com": 84
   },
   "cache": {
     "enabled": true,
@@ -402,18 +402,18 @@
     "avg_latency_ms": 0
   },
   "audit": {
-    "kept": 778,
+    "kept": 774,
     "dropped": 0,
-    "insecure": 18,
-    "private_hosts": 35,
-    "placeholder_credentials": 3,
+    "insecure": 16,
+    "private_hosts": 46,
+    "placeholder_credentials": 10,
     "warnings": {
-      "unknown-network": 109,
-      "private-host": 35,
-      "allow-insecure": 18,
-      "weak-credential": 3
+      "unknown-network": 105,
+      "private-host": 46,
+      "allow-insecure": 16,
+      "weak-credential": 10
     },
     "dropped_reasons": {}
   },
-  "previous_total": 747
+  "previous_total": 778
 }
