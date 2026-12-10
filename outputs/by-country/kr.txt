@@ -2,8 +2,7 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://7e68e32f-8015-4f37-9082-70e8b0b58043@3.36.109.24:443?sni=emby.zqt-link.top&flow=xtls-rprx-vision&fp=chrome&security=tls#POPVPN 0280 🇰🇷 KR VLESS TLS
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@3.36.109.24:443?insecure=1&sni=www.bing.com#POPVPN 0454 🇰🇷 KR HY2 TLS
-vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?type=ws&path=/#POPVPN 0566 🇰🇷 KR VLESS WS
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMjI0Mg==@115.161.136.145:10099#POPVPN 0591 🇰🇷 KR SS CHACHA20-IETF-POLY1305
-ss://YWVzLTI1Ni1nY206cXBvd2lfdmlwX3R1bm5lbF8yMDI2X3NlY3VyZQ==@211.233.33.228:8388#POPVPN 0624 🇰🇷 KR SS AES-256-GCM
+vless://a816c16c-e49c-4504-b57c-8b984ba79c65@203.227.191.97:443?flow=xtls-rprx-vision&fp=safari&host=www.apple.com&path=%2F&pbk=Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w&security=reality&sid=48a23b8e56c6a285&sni=www.apple.com&type=tcp#POPVPN 0063 🇰🇷 KR VLESS REALITY
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@54.180.202.251:443?insecure=1&sni=www.bing.com#POPVPN 0524 🇰🇷 KR HY2 TLS
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMjI0Mg==@115.161.136.145:10099#POPVPN 0664 🇰🇷 KR SS CHACHA20-IETF-POLY1305
+ss://YWVzLTI1Ni1nY206cXBvd2lfdmlwX3R1bm5lbF8yMDI2X3NlY3VyZQ==@211.233.33.228:8388#POPVPN 0701 🇰🇷 KR SS AES-256-GCM
