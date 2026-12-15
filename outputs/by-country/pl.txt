@@ -2,7 +2,9 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://2572194e-39b2-4c45-a0a5-a29d3fb4c722@3642abt.pl4.hopnode.icu:443?sni=3642abt.pl4.hopnode.icu&fp=firefox&security=tls#POPVPN 0275 🇵🇱 PL VLESS TLS
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?sni=95e489t.pl17.hopnode.icu&fp=chrome&security=tls#POPVPN 0280 🇵🇱 PL VLESS TLS
-vless://69c4d58e-b232-4668-97d7-b43d96b739fb@77.83.198.35:443?sni=6a64d6t.pl5.hopnode.icu&flow=xtls-rprx-vision&fp=firefox&security=tls#POPVPN 0283 🇵🇱 PL VLESS TLS
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?sni=www.cloudflare.com&flow=xtls-rprx-vision&fp=safari&security=tls#POPVPN 0284 🇵🇱 PL VLESS TLS
+vless://69c4d58e-b232-4668-97d7-b43d96b739fb@77.83.198.35:443?security=reality&type=tcp&packetEncoding=xudp&sni=6a64d6t.pl5.hopnode.icu&fp=firefox&flow=xtls-rprx-vision&sid=ade1cf236f098397&pbk=zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA&encryption=none#POPVPN 0068 🇵🇱 PL VLESS REALITY
+vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=safari&flow=xtls-rprx-vision&sid=fa3ea655619a3e78&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&encryption=none#POPVPN 0070 🇵🇱 PL VLESS REALITY
+vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@185.138.90.76:443?sni=pl1.efv.me&fp=firefox&security=tls#POPVPN 0230 🇵🇱 PL VLESS TLS
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?sni=95e489t.pl17.hopnode.icu&fp=firefox&security=tls#POPVPN 0250 🇵🇱 PL VLESS TLS
+vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?sni=www.cloudflare.com&flow=xtls-rprx-vision&fp=safari&security=tls#POPVPN 0259 🇵🇱 PL VLESS TLS
+vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@pl1.efv.me:443?sni=pl1.efv.me&fp=chrome&security=tls#POPVPN 0274 🇵🇱 PL VLESS TLS
