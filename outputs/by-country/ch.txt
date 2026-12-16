@@ -2,8 +2,12 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@153.56.229.45:443?encryption=none&security=reality&sni=db66aft.ch1.h1clayd.click&fp=firefox&pbk=a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY&sid=8e80a263986b5eac&type=tcp&headerType=none#POPVPN 0019 🇨🇭 CH VLESS REALITY
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@153.56.229.45:443?sni=db66aft.ch1.h1clayd.click&fp=firefox&security=tls#POPVPN 0275 🇨🇭 CH VLESS TLS
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@e3b2d8x.ch1.h1clayd.click:443?sni=e3b2d8x.ch1.h1clayd.click&fp=firefox&security=tls#POPVPN 0315 🇨🇭 CH VLESS TLS
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.104:19999#POPVPN 0688 🇨🇭 CH SS AES-256-GCM
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.75:19999#POPVPN 0689 🇨🇭 CH SS AES-256-GCM
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@153.56.229.45:443?encryption=none&security=reality&sni=db66aft.ch1.h1clayd.click&fp=firefox&pbk=a2q7VwSkDG3F08gwMePswHnrmklQmTRx37KPIg4H2FY&sid=8e80a263986b5eac&type=tcp&headerType=none#POPVPN 0017 🇨🇭 CH VLESS REALITY
+vless://3950b45e-740d-4dca-ac95-505ec8534592@45.90.59.15:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=19253fae84102271&pbk=P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY#POPVPN 0071 🇨🇭 CH VLESS REALITY
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@153.56.229.45:443?sni=db66aft.ch1.h1clayd.click&fp=firefox&security=tls#POPVPN 0306 🇨🇭 CH VLESS TLS
+vmess://eyJ2IjogIjIiLCAicHMiOiAiUE9QVlBOIDA0NzYg8J+HqPCfh60gQ0ggVk1FU1MgVExTIiwgImFkZCI6ICIxNzguOTQuMjEzLjgiLCAicG9ydCI6IDEyNzAsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAieG1maGxweS5jb20ifQ==
+vmess://eyJ2IjogIjIiLCAicHMiOiAiUE9QVlBOIDA0Nzcg8J+HqPCfh60gQ0ggVk1FU1MgVExTIiwgImFkZCI6ICIxNzguOTQuMjEzLjgiLCAicG9ydCI6IDEyNzAsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUifQ==
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.94.213.9:19999#POPVPN 0663 🇨🇭 CH SS AES-256-GCM
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@23.166.88.127:19999#POPVPN 0686 🇨🇭 CH SS AES-256-GCM
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.104:19999#POPVPN 0706 🇨🇭 CH SS AES-256-GCM
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@79.127.184.75:19999#POPVPN 0707 🇨🇭 CH SS AES-256-GCM
