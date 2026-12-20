@@ -2,6 +2,8 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.7:52014?sni=cloudflare.com&flow=xtls-rprx-vision&fp=random&security=tls#POPVPN 0408 🇦🇷 AR VLESS TLS
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.18:19999#POPVPN 0955 🇦🇷 AR SS AES-256-GCM
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.9:19999#POPVPN 0956 🇦🇷 AR SS AES-256-GCM
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.16:52014?flow=xtls-rprx-vision&security=reality&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#POPVPN 0194 🇦🇷 AR VLESS REALITY
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.7:52014?security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=cloudflare.com&type=tcp&headerType=none&host=cloudflare.com&path=%2F#POPVPN 0195 🇦🇷 AR VLESS REALITY
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@89.40.166.7:52014?sni=cloudflare.com&flow=xtls-rprx-vision&fp=random&security=tls#POPVPN 0401 🇦🇷 AR VLESS TLS
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.18:19999#POPVPN 0971 🇦🇷 AR SS AES-256-GCM
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@89.40.166.9:19999#POPVPN 0972 🇦🇷 AR SS AES-256-GCM
