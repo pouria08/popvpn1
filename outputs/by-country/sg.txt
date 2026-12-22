@@ -2,14 +2,14 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://0dedd47d-47b9-4ed1-9c9f-cbeecad57a68@43.163.112.174:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=mXQudYHNu0pebcdk1_qn-UgcmwhjaV7y9UrYu3HX7Rg&sid=0123456789abcdef&type=tcp&headerType=none#POPVPN 0150 🇸🇬 SG VLESS REALITY
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@13.228.25.1:443?insecure=1&sni=www.bing.com#POPVPN 0454 🇸🇬 SG HY2 TLS
-hysteria2://lcukeQcjj91y5esgo4RzHjczY4Dv4UJy@66.42.62.253:443?insecure=1&sni=www.cloudflare.com&obfs=salamander&obfs-password=DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY#POPVPN 0462 🇸🇬 SG HY2 TLS
-vmess://eyJ2IjogIjIiLCAicHMiOiAiUE9QVlBOIDA0OTQg8J+HuPCfh6wgU0cgVk1FU1MgVExTIiwgImFkZCI6ICIxNTEuMjQ3LjEwNy4zNSIsICJwb3J0IjogMTI3MCwgImFpZCI6IDAsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9
-vmess://eyJ2IjogIjIiLCAicHMiOiAiUE9QVlBOIDA1MDIg8J+HuPCfh6wgU0cgVk1FU1MgVExTIiwgImFkZCI6ICIxNTguMTczLjE0Mi4yMDgiLCAicG9ydCI6IDEyNzAsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAieG1maGxweS5jb20ifQ==
-vless://3e06b1db-2efb-446e-ba2d-68850dfd2f9d@104.26.13.31:8080?sni=ip.sb&type=ws&host=bdfba-cool-tree-b580.v8fz4kbv.workers.dev&path=/#POPVPN 0671 🇸🇬 SG VLESS WS
-trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#POPVPN 0710 🇸🇬 SG TROJAN WS
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#POPVPN 0737 🇸🇬 SG SS AES-256-GCM
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#POPVPN 0738 🇸🇬 SG SS AES-256-GCM
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.74:19999#POPVPN 0739 🇸🇬 SG SS AES-256-GCM
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.142.9:19999#POPVPN 0761 🇸🇬 SG SS AES-256-GCM
+vless://0dedd47d-47b9-4ed1-9c9f-cbeecad57a68@43.163.112.174:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=mXQudYHNu0pebcdk1_qn-UgcmwhjaV7y9UrYu3HX7Rg&sid=0123456789abcdef&type=tcp&headerType=none#POPVPN 0145 🇸🇬 SG VLESS REALITY
+vless://6b9aec02-7ea9-4760-bbfa-738341571e01@66.90.116.135:443?sni=www.apple.com&flow=xtls-rprx-vision&fp=safari&security=tls#POPVPN 0371 🇸🇬 SG VLESS TLS
+vmess://eyJ2IjogIjIiLCAicHMiOiAiUE9QVlBOIDA1MDIg8J+HuPCfh6wgU0cgVk1FU1MgVExTIiwgImFkZCI6ICIxNTEuMjQ3LjEwNy4zNSIsICJwb3J0IjogMTI3MCwgImFpZCI6IDAsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAibm9uZSIsICJ0bHMiOiAidGxzIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9
+vmess://eyJ2IjogIjIiLCAicHMiOiAiUE9QVlBOIDA1MTAg8J+HuPCfh6wgU0cgVk1FU1MgVExTIiwgImFkZCI6ICIxNTguMTczLjE0Mi4yMDgiLCAicG9ydCI6IDEyNzAsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAieG1maGxweS5jb20ifQ==
+vless://999ccd5a-7f5d-4cd2-8686-176bb0dc507b@163.128.98.245:443?#POPVPN 0689 🇸🇬 SG VLESS TCP
+vless://ca678d26-5435-4d13-b378-06c4c3b070ff@5.34.177.164:443?#POPVPN 0691 🇸🇬 SG VLESS TCP
+trojan://ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f@www.wto.org:8443?allowInsecure=1&sni=jiangjc.pages.dev&type=ws&host=jiangjc.pages.dev&path=/#POPVPN 0696 🇸🇬 SG TROJAN WS
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#POPVPN 0713 🇸🇬 SG SS AES-256-GCM
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#POPVPN 0714 🇸🇬 SG SS AES-256-GCM
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.74:19999#POPVPN 0715 🇸🇬 SG SS AES-256-GCM
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.142.9:19999#POPVPN 0742 🇸🇬 SG SS AES-256-GCM
