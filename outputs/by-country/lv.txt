@@ -2,4 +2,6 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://cbc642b4-1b87-4eab-aa3b-79ac296483ff@144.31.174.188:17443?sni=www.samsung.com&fp=firefox&security=tls#POPVPN 0332 🇱🇻 LV VLESS TLS
+vless://cbc642b4-1b87-4eab-aa3b-79ac296483ff@144.31.174.188:2053?sni=www.samsung.com&flow=xtls-rprx-vision-udp443&fp=firefox&security=tls#POPVPN 0393 🇱🇻 LV VLESS TLS
+vless://cbc642b4-1b87-4eab-aa3b-79ac296483ff@144.31.174.188:17443?sni=www.samsung.com&fp=firefox&security=tls#POPVPN 0394 🇱🇻 LV VLESS TLS
+vless://d59ebc9b-7dbb-4794-a033-c6688b986d70@195.123.213.218:443?sni=www.cloudflare.com&flow=xtls-rprx-vision&fp=firefox&security=tls#POPVPN 0403 🇱🇻 LV VLESS TLS
