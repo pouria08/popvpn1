@@ -1,19 +1,19 @@
 {
-  "generated_at": "2026-12-28 11:44:47 UTC",
+  "generated_at": "2026-12-28 22:36:35 UTC",
   "version": "2.0.0",
-  "duration_ms": 1114,
-  "total": 992,
-  "unique": 992,
-  "parsed": 1229,
-  "raw_lines": 1234,
-  "duplicates": 237,
-  "invalid": 5,
+  "duration_ms": 1079,
+  "total": 1004,
+  "unique": 1004,
+  "parsed": 1272,
+  "raw_lines": 1280,
+  "duplicates": 268,
+  "invalid": 8,
   "by_protocol": {
-    "vless": 536,
-    "trojan": 11,
+    "vless": 548,
+    "trojan": 13,
     "hy2": 21,
-    "vmess": 147,
-    "ss": 277
+    "vmess": 136,
+    "ss": 286
   },
   "by_country": [
     {
@@ -21,28 +21,28 @@
       "name": "Unknown",
       "flag": "🏳️",
       "region": "",
-      "count": 348
+      "count": 385
     },
     {
       "code": "US",
       "name": "United States",
       "flag": "🇺🇸",
       "region": "NA",
-      "count": 254
+      "count": 253
     },
     {
       "code": "DE",
       "name": "Germany",
       "flag": "🇩🇪",
       "region": "EU",
-      "count": 74
+      "count": 66
     },
     {
       "code": "FI",
       "name": "Finland",
       "flag": "🇫🇮",
       "region": "EU",
-      "count": 33
+      "count": 32
     },
     {
       "code": "GB",
@@ -52,18 +52,18 @@
       "count": 32
     },
     {
-      "code": "NL",
-      "name": "Netherlands",
-      "flag": "🇳🇱",
-      "region": "EU",
-      "count": 29
-    },
-    {
       "code": "FR",
       "name": "France",
       "flag": "🇫🇷",
       "region": "EU",
-      "count": 27
+      "count": 26
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "flag": "🇳🇱",
+      "region": "EU",
+      "count": 26
     },
     {
       "code": "JP",
@@ -73,17 +73,17 @@
       "count": 22
     },
     {
-      "code": "CH",
-      "name": "Switzerland",
-      "flag": "🇨🇭",
-      "region": "EU",
-      "count": 21
-    },
-    {
       "code": "CA",
       "name": "Canada",
       "flag": "🇨🇦",
       "region": "NA",
+      "count": 21
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "flag": "🇨🇭",
+      "region": "EU",
       "count": 18
     },
     {
@@ -115,18 +115,18 @@
       "count": 11
     },
     {
-      "code": "SE",
-      "name": "Sweden",
-      "flag": "🇸🇪",
-      "region": "EU",
-      "count": 9
-    },
-    {
       "code": "PL",
       "name": "Poland",
       "flag": "🇵🇱",
       "region": "EU",
       "count": 8
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "flag": "🇸🇪",
+      "region": "EU",
+      "count": 7
     },
     {
       "code": "RU",
@@ -140,13 +140,6 @@
       "name": "Brazil",
       "flag": "🇧🇷",
       "region": "SA",
-      "count": 4
-    },
-    {
-      "code": "KR",
-      "name": "South Korea",
-      "flag": "🇰🇷",
-      "region": "",
       "count": 4
     },
     {
@@ -164,25 +157,11 @@
       "count": 3
     },
     {
-      "code": "IE",
-      "name": "Ireland",
-      "flag": "🇮🇪",
-      "region": "EU",
-      "count": 3
-    },
-    {
-      "code": "IS",
-      "name": "Iceland",
-      "flag": "🇮🇸",
-      "region": "EU",
-      "count": 3
-    },
-    {
-      "code": "CN",
-      "name": "China",
-      "flag": "🇨🇳",
+      "code": "MY",
+      "name": "Malaysia",
+      "flag": "🇲🇾",
       "region": "AS",
-      "count": 2
+      "count": 3
     },
     {
       "code": "CZ",
@@ -199,6 +178,13 @@
       "count": 2
     },
     {
+      "code": "IE",
+      "name": "Ireland",
+      "flag": "🇮🇪",
+      "region": "EU",
+      "count": 2
+    },
+    {
       "code": "IL",
       "name": "Israel",
       "flag": "🇮🇱",
@@ -206,24 +192,17 @@
       "count": 2
     },
     {
-      "code": "IR",
-      "name": "Iran",
-      "flag": "🇮🇷",
-      "region": "",
-      "count": 2
-    },
-    {
-      "code": "KZ",
-      "name": "Kazakhstan",
-      "flag": "🇰🇿",
-      "region": "AS",
-      "count": 2
-    },
-    {
-      "code": "LV",
-      "name": "Latvia",
-      "flag": "🇱🇻",
+      "code": "IS",
+      "name": "Iceland",
+      "flag": "🇮🇸",
       "region": "EU",
+      "count": 2
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
+      "flag": "🇰🇷",
+      "region": "",
       "count": 2
     },
     {
@@ -234,13 +213,6 @@
       "count": 2
     },
     {
-      "code": "MY",
-      "name": "Malaysia",
-      "flag": "🇲🇾",
-      "region": "AS",
-      "count": 2
-    },
-    {
       "code": "TH",
       "name": "Thailand",
       "flag": "🇹🇭",
@@ -248,24 +220,17 @@
       "count": 2
     },
     {
-      "code": "TR",
-      "name": "Türkiye",
-      "flag": "🇹🇷",
-      "region": "",
-      "count": 2
-    },
-    {
-      "code": "UA",
-      "name": "Ukraine",
-      "flag": "🇺🇦",
-      "region": "EU",
-      "count": 2
-    },
-    {
       "code": "VN",
       "name": "Vietnam",
       "flag": "🇻🇳",
       "region": "AS",
+      "count": 2
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa",
+      "flag": "🇿🇦",
+      "region": "AF",
       "count": 2
     },
     {
@@ -297,6 +262,13 @@
       "count": 1
     },
     {
+      "code": "CN",
+      "name": "China",
+      "flag": "🇨🇳",
+      "region": "AS",
+      "count": 1
+    },
+    {
       "code": "EG",
       "name": "Egypt",
       "flag": "🇪🇬",
@@ -311,10 +283,31 @@
       "count": 1
     },
     {
+      "code": "IR",
+      "name": "Iran",
+      "flag": "🇮🇷",
+      "region": "",
+      "count": 1
+    },
+    {
+      "code": "KZ",
+      "name": "Kazakhstan",
+      "flag": "🇰🇿",
+      "region": "AS",
+      "count": 1
+    },
+    {
       "code": "LK",
       "name": "Sri Lanka",
       "flag": "🇱🇰",
       "region": "AS",
+      "count": 1
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "flag": "🇱🇻",
+      "region": "EU",
       "count": 1
     },
     {
@@ -360,21 +353,21 @@
       "count": 1
     },
     {
+      "code": "TR",
+      "name": "Türkiye",
+      "flag": "🇹🇷",
+      "region": "",
+      "count": 1
+    },
+    {
       "code": "TW",
       "name": "Taiwan",
       "flag": "🇹🇼",
       "region": "AS",
       "count": 1
-    },
-    {
-      "code": "ZA",
-      "name": "South Africa",
-      "flag": "🇿🇦",
-      "region": "AF",
-      "count": 1
     }
   ],
-  "country_count": 51,
+  "country_count": 50,
   "sources": {
     "total": 11,
     "ok": 11,
@@ -385,10 +378,10 @@
     {
       "name": "boltnet.org",
       "url": "https://boltnet.org/m/YVJWwJp9BfQ1_cw2ag9UJw",
-      "last_configs": 8,
+      "last_configs": 7,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 988,
+      "elapsed_ms": 949,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -398,8 +391,8 @@
       "url": "https://cdn.jsdelivr.net/gh/peasoft/NoMoreWalls@master/list.txt",
       "last_configs": 340,
       "ok": true,
-      "from_cache": false,
-      "elapsed_ms": 152,
+      "from_cache": true,
+      "elapsed_ms": 134,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -407,10 +400,10 @@
     {
       "name": "raw.githubusercontent.com",
       "url": "https://raw.githubusercontent.com/miladtahanian/V2RayCFGDumper/refs/heads/main/sub.txt",
-      "last_configs": 370,
+      "last_configs": 397,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 85,
+      "elapsed_ms": 260,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -421,7 +414,7 @@
       "last_configs": 41,
       "ok": true,
       "from_cache": true,
-      "elapsed_ms": 84,
+      "elapsed_ms": 187,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -429,10 +422,10 @@
     {
       "name": "raw.githubusercontent.com",
       "url": "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub7.txt",
-      "last_configs": 49,
+      "last_configs": 50,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 72,
+      "elapsed_ms": 171,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -443,7 +436,7 @@
       "last_configs": 34,
       "ok": true,
       "from_cache": true,
-      "elapsed_ms": 92,
+      "elapsed_ms": 186,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -451,10 +444,10 @@
     {
       "name": "raw.githubusercontent.com",
       "url": "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
-      "last_configs": 6,
+      "last_configs": 11,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 50,
+      "elapsed_ms": 119,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -465,7 +458,7 @@
       "last_configs": 61,
       "ok": true,
       "from_cache": true,
-      "elapsed_ms": 78,
+      "elapsed_ms": 186,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -476,7 +469,7 @@
       "last_configs": 50,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 78,
+      "elapsed_ms": 198,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -484,10 +477,10 @@
     {
       "name": "raw.githubusercontent.com",
       "url": "https://raw.githubusercontent.com/SoliSpirit/SolVPN/main/Subscribes/sub10.txt",
-      "last_configs": 50,
+      "last_configs": 49,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 93,
+      "elapsed_ms": 200,
       "error": "",
       "success_rate": 1.0,
       "paused": false
@@ -495,19 +488,19 @@
     {
       "name": "raw.githubusercontent.com",
       "url": "https://raw.githubusercontent.com/Diversan313/apex-parser/main/subs/other/countries/US/alive_US.txt",
-      "last_configs": 220,
+      "last_configs": 232,
       "ok": true,
       "from_cache": false,
-      "elapsed_ms": 97,
+      "elapsed_ms": 170,
       "error": "",
       "success_rate": 1.0,
       "paused": false
     }
   ],
   "per_source": {
-    "boltnet.org": 8,
+    "boltnet.org": 7,
     "cdn.jsdelivr.net": 340,
-    "raw.githubusercontent.com": 220
+    "raw.githubusercontent.com": 232
   },
   "cache": {
     "enabled": true,
@@ -528,18 +521,18 @@
     "avg_latency_ms": 0
   },
   "audit": {
-    "kept": 992,
+    "kept": 1004,
     "dropped": 0,
     "insecure": 22,
     "private_hosts": 10,
     "placeholder_credentials": 25,
     "warnings": {
-      "unknown-network": 142,
+      "unknown-network": 135,
       "weak-credential": 25,
       "allow-insecure": 22,
       "private-host": 10
     },
     "dropped_reasons": {}
   },
-  "previous_total": 1099
+  "previous_total": 992
 }
