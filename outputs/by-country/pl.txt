@@ -2,11 +2,12 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@80.47.13.5:8443?path=%2Fapi%2Fv2%2Fstream%3F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=pl01.importmsk.org&fp=firefox&type=ws&allowInsecure=0&sni=pl01.importmsk.org#POPVPN 0180 🇵🇱 PL VLESS WS
-vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.89.11:6658?sni=utpn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#POPVPN 0248 🇵🇱 PL VLESS TLS
-vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.89.179:7382?sni=nonhr.info&flow=xtls-rprx-vision&fp=chrome&security=tls#POPVPN 0249 🇵🇱 PL VLESS TLS
-vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.96.26:7252?sni=odiome.biz&flow=xtls-rprx-vision&fp=chrome&security=tls#POPVPN 0250 🇵🇱 PL VLESS TLS
-vless://06285b43-b428-4512-9e49-715154406d4a@177.202.71.170:443?sni=plcdn-a1.msemse.ru&flow=xtls-rprx-vision-udp443&fp=firefox&security=tls#POPVPN 0255 🇵🇱 PL VLESS TLS
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?sni=www.cloudflare.com&flow=xtls-rprx-vision&fp=safari&security=tls#POPVPN 0285 🇵🇱 PL VLESS TLS
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.95.224.9:19999#POPVPN 0626 🇵🇱 PL SS AES-256-GCM
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@84.20.4.84:19999#POPVPN 0748 🇵🇱 PL SS AES-256-GCM
+vless://06285b43-b428-4512-9e49-715154406d4a@177.202.71.170:443?security=reality&encryption=none&pbk=0pHfu_qLUW9ZwWoc-XD86zA3eunem5_xCptVmBs3lTA&host=/%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=plcdn-a1.msemse.ru&sid=58b281371fb21d07#POPVPN 0035 🇵🇱 PL VLESS REALITY
+vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.96.84:6748?security=reality&encryption=none&pbk=jGmjU0vrRXCnIwn0rVatYKf5ihWZhMvqidp2ceY1QAM&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=culpavd.net&sid=8c01e365#POPVPN 0122 🇵🇱 PL VLESS REALITY
+vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@80.47.13.5:8443?path=/api/v2/stream&security=tls&alpn=http/1.1&encryption=none&insecure=0&host=pl01.importmsk.org&fp=firefox&type=ws&allowInsecure=0&sni=pl01.importmsk.org#POPVPN 0193 🇵🇱 PL VLESS WS
+vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.89.11:6658?sni=utpn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#POPVPN 0261 🇵🇱 PL VLESS TLS
+vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.89.179:7382?sni=nonhr.info&flow=xtls-rprx-vision&fp=chrome&security=tls#POPVPN 0262 🇵🇱 PL VLESS TLS
+vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.96.26:7252?sni=odiome.biz&flow=xtls-rprx-vision&fp=chrome&security=tls#POPVPN 0263 🇵🇱 PL VLESS TLS
+vless://8bb9eb74-b75c-42a5-8679-eec47e8169ec@82.41.162.26:443?sni=19636dx.pl15.hollins.pics&fp=chrome&security=tls#POPVPN 0292 🇵🇱 PL VLESS TLS
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.95.224.9:19999#POPVPN 0602 🇵🇱 PL SS AES-256-GCM
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@84.20.4.84:19999#POPVPN 0712 🇵🇱 PL SS AES-256-GCM

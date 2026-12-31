@@ -2,4 +2,9 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://afb9a21c-f774-4a20-a594-34b846194854@143.246.207.12:8443?sni=tg.aerthion.ru&flow=xtls-rprx-vision&fp=firefox&security=tls#POPVPN 0246 🇷🇺 RU VLESS TLS
+vless://fea44a61-4341-40ec-9695-7e8af54f94b9@api-07.maxcdn.lc:443?type=grpc&security=reality&encryption=none&sni=api-07.maxcdn.lc&fp=chrome&pbk=w_hrubefrDzoh5rEB3jFTx4j-t7o1HMyyo1bAE1a8D0&sid=316d0a3751f3122d&serviceName=google.storage.v2.Storage&mode=gun#POPVPN 0004 🇷🇺 RU VLESS REALITY
+vless://47ca4852-2813-41f8-bc08-64e768d353a5@89.19.222.242:443?security=reality&encryption=none&pbk=QQZQVGy8uV4JSgPJ6a8jA56bptsSifntKDJjhSvOl2I&headerType=none&fp=firefox&type=tcp&flow=xtls-rprx-vision&sni=musicboss.eu&sid=197e9c7abe#POPVPN 0109 🇷🇺 RU VLESS REALITY
+vless://00000000-0000-0001-0000-000000000000@cdn.dobrotogether.fun:443?path=%2Fsession-ws&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=cdn.dobrotogether.fun&fp=chrome&type=ws&allowInsecure=0&sni=cdn.dobrotogether.fun#POPVPN 0206 🇷🇺 RU VLESS WS
+vless://68e18236-7c1d-4649-b7a1-34a530e50b16@185.126.66.103:8444?sni=ru-366-72e2.tunel-to-russia.site&alpn=h2%2Chttp/1.1&fp=firefox&security=tls#POPVPN 0237 🇷🇺 RU VLESS TLS
+vless://afb9a21c-f774-4a20-a594-34b846194854@143.246.207.12:8443?sni=tg.aerthion.ru&flow=xtls-rprx-vision&fp=firefox&security=tls#POPVPN 0259 🇷🇺 RU VLESS TLS
+trojan://ec372a36-5e22-4901-84dc-a1b1f68bcb20@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#POPVPN 0731 🇷🇺 RU TROJAN TLS
