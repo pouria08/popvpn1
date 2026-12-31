@@ -2,9 +2,11 @@
 #profile-update-interval: 1
 #subscription-userinfo: upload=0; download=0; total=10737418240000000; expire=2546249531
 
-vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.89.11:6658?sni=utpn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#POPVPN 0367 🇵🇱 PL VLESS TLS
-vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.89.179:7382?sni=nonhr.info&flow=xtls-rprx-vision&fp=chrome&security=tls#POPVPN 0368 🇵🇱 PL VLESS TLS
-vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.96.26:7252?sni=odiome.biz&flow=xtls-rprx-vision&fp=chrome&security=tls#POPVPN 0369 🇵🇱 PL VLESS TLS
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?sni=www.cloudflare.com&flow=xtls-rprx-vision&fp=safari&security=tls#POPVPN 0403 🇵🇱 PL VLESS TLS
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.95.224.9:19999#POPVPN 0756 🇵🇱 PL SS AES-256-GCM
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@84.20.4.84:19999#POPVPN 0875 🇵🇱 PL SS AES-256-GCM
+vless://bf52369e-108b-424a-b8fb-d6fd92bfd50f@80.47.13.5:8443?path=%2Fapi%2Fv2%2Fstream%3F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=pl01.importmsk.org&fp=firefox&type=ws&allowInsecure=0&sni=pl01.importmsk.org#POPVPN 0246 🇵🇱 PL VLESS WS
+vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.89.11:6658?sni=utpn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#POPVPN 0313 🇵🇱 PL VLESS TLS
+vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.89.179:7382?sni=nonhr.info&flow=xtls-rprx-vision&fp=chrome&security=tls#POPVPN 0314 🇵🇱 PL VLESS TLS
+vless://859b7d71-a9fc-4234-8e03-42eb876a170a@151.115.96.26:7252?sni=odiome.biz&flow=xtls-rprx-vision&fp=chrome&security=tls#POPVPN 0315 🇵🇱 PL VLESS TLS
+vless://06285b43-b428-4512-9e49-715154406d4a@177.202.71.170:443?sni=plcdn-a1.msemse.ru&flow=xtls-rprx-vision-udp443&fp=firefox&security=tls#POPVPN 0320 🇵🇱 PL VLESS TLS
+vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?sni=www.cloudflare.com&flow=xtls-rprx-vision&fp=safari&security=tls#POPVPN 0350 🇵🇱 PL VLESS TLS
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@178.95.224.9:19999#POPVPN 0669 🇵🇱 PL SS AES-256-GCM
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@84.20.4.84:19999#POPVPN 0793 🇵🇱 PL SS AES-256-GCM
