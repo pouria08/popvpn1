@@ -78,6 +78,19 @@
       "reliability": 1.0,
       "successes": 73
     },
+    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/refs/heads/main/iran/configs.txt": {
+      "attempts": 1,
+      "avg_ms": 42,
+      "fail_streak": 0,
+      "last_configs": 325,
+      "last_error": "",
+      "last_fail_at": 0,
+      "last_ok_at": 1798782689,
+      "last_status": 200,
+      "name": "raw.githubusercontent.com",
+      "reliability": 1.0,
+      "successes": 1
+    },
     "https://raw.githubusercontent.com/3000S-HTTP/sNSub/main/output/best59_base64.txt": {
       "attempts": 155,
       "avg_ms": 120,
@@ -403,6 +416,19 @@
       "reliability": 1.0,
       "successes": 84
     },
+    "https://raw.githubusercontent.com/xsparvin/xsparvin-config/main/configs.txt": {
+      "attempts": 1,
+      "avg_ms": 50,
+      "fail_streak": 0,
+      "last_configs": 12,
+      "last_error": "",
+      "last_fail_at": 0,
+      "last_ok_at": 1798782689,
+      "last_status": 200,
+      "name": "raw.githubusercontent.com",
+      "reliability": 1.0,
+      "successes": 1
+    },
     "https://shadowmere.xyz/api/b64sub/": {
       "attempts": 56,
       "avg_ms": 568,
@@ -417,5 +443,5 @@
       "successes": 13
     }
   },
-  "updated_at": 1798771713
+  "updated_at": 1798782693
 }
