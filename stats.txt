@@ -1,38 +1,38 @@
 ==============================================================
   POPVPN X — subscription statistics
 ==============================================================
-  generated      : 2026-12-31 21:54:27 UTC
-  run duration   : 792 ms
-  total configs  : 896
-  unique configs : 896
-  duplicates     : 245
-  invalid lines  : 7
+  generated      : 2027-01-01 02:48:33 UTC
+  run duration   : 939 ms
+  total configs  : 980
+  unique configs : 980
+  duplicates     : 248
+  invalid lines  : 9
 
   per protocol:
-    VLESS        452
-    SS           268
-    VMESS        119
-    HY2          47
+    VLESS        484
+    SS           283
+    VMESS        150
+    HY2          53
     TROJAN       10
 
-  countries      : 45
+  countries      : 46
   top countries :
-    🏳️ ? Unknown              371
-    🇺🇸 US United States        163
-    🇩🇪 DE Germany              61
-    🇳🇱 NL Netherlands          36
-    🇬🇧 GB United Kingdom       33
-    🇫🇮 FI Finland              32
-    🇯🇵 JP Japan                28
+    🏳️ ? Unknown              344
+    🇺🇸 US United States        276
+    🇩🇪 DE Germany              58
+    🇬🇧 GB United Kingdom       35
+    🇫🇮 FI Finland              33
+    🇳🇱 NL Netherlands          32
     🇫🇷 FR France               26
+    🇯🇵 JP Japan                26
 
   sources        : 11 (ok 11 / failed 0 / paused 0)
   cache hit rate : 0%
 
   security audit :
-    insecure        : 39
-    private hosts   : 13
-    placeholder keys: 25
+    insecure        : 36
+    private hosts   : 12
+    placeholder keys: 24
     dropped         : 0
 
 ==============================================================
